@@ -1,0 +1,102 @@
+{
+  "year": 2025,
+  "dataset": "BTS Reporting Carrier On-Time Performance",
+  "archives": [
+    {
+      "month": "2025-01",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_1.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_1.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_1.csv",
+      "size": 27108664,
+      "sha256": "868387dcedaef1b8d8392e608e642219fde50d594c3cf2094aec858167629ccf"
+    },
+    {
+      "month": "2025-02",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_2.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_2.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_2.csv",
+      "size": 25302583,
+      "sha256": "12dc8dbdb3c8b3c20d4c00a8b188196ae202f781a8760871ae502a9c733d0ecd"
+    },
+    {
+      "month": "2025-03",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_3.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_3.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_3.csv",
+      "size": 30544825,
+      "sha256": "9c80fbc2112cdbf3f0613ec2001ba019b3ad75511cd69657080736e7eda9cef4"
+    },
+    {
+      "month": "2025-04",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_4.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_4.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_4.csv",
+      "size": 29369186,
+      "sha256": "f3718431e988e2afd53a1714dfca37f67355b6fc06b02eb506bffa39300d608c"
+    },
+    {
+      "month": "2025-05",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_5.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_5.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_5.csv",
+      "size": 30830593,
+      "sha256": "17c3419d7169b313b2bc8ddd3fd57e1e2d4d959c35f2da17f6a5610d4bac7d63"
+    },
+    {
+      "month": "2025-06",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_6.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_6.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_6.csv",
+      "size": 31131411,
+      "sha256": "087b75e4e059516ca1181e58955d062f341933adb2706e5b2404ed10c9ecbdc6"
+    },
+    {
+      "month": "2025-07",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_7.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_7.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_7.csv",
+      "size": 32208704,
+      "sha256": "74309a3a734d5104b4c212390c06eb3acacff15124b9cea49ba7d69a609a0d19"
+    },
+    {
+      "month": "2025-08",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_8.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_8.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_8.csv",
+      "size": 30864245,
+      "sha256": "405668b8a807266236a635efbc1e9364abfb756db1a5c895e45abc9c7b7684f1"
+    },
+    {
+      "month": "2025-09",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_9.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_9.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_9.csv",
+      "size": 28151630,
+      "sha256": "adc722b1c14944451b20ddcdbeec69bbc092310ab8044f758b8f4b82fde8d017"
+    },
+    {
+      "month": "2025-10",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_10.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_10.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_10.csv",
+      "size": 30723803,
+      "sha256": "05d14d3fd67fa3e04b97c4d6bc7386f4a6c1cda13d2506cf0e9f0a6c620ed111"
+    },
+    {
+      "month": "2025-11",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_11.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_11.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_11.csv",
+      "size": 28847755,
+      "sha256": "6d5b68eea3ebb25f3cb2843e701a6c809b5455301b3bbd7802a20d522ed770c8"
+    },
+    {
+      "month": "2025-12",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_12.zip",
+      "file": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_12.zip",
+      "member": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_12.csv",
+      "size": 30337431,
+      "sha256": "a2af96d186bc9997fef47382b8589198281c9a722286d88f30032af8ee7dcd0f"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "source_rows": 7001619,
+  "scheduled": 360771,
+  "delay_known": 351504,
+  "delay_missing": 0,
+  "late_15": 77040,
+  "cancelled": 9267,
+  "airport_days": {
+    "EWR": 365,
+    "JFK": 365,
+    "LGA": 365
+  },
+  "heatmap_minimum_denominator": 200,
+  "canceled_with_delay_flag": 633,
+  "monthly_loads": [
+    {
+      "month": "2025-01",
+      "scanned": 539747,
+      "scoped": 29376,
+      "canceled_with_delay_flag": 10,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 31,
+        "JFK": 31,
+        "LGA": 31
+      }
+    },
+    {
+      "month": "2025-02",
+      "scanned": 504884,
+      "scoped": 27307,
+      "canceled_with_delay_flag": 19,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 28,
+        "JFK": 28,
+        "LGA": 28
+      }
+    },
+    {
+      "month": "2025-03",
+      "scanned": 600872,
+      "scoped": 30606,
+      "canceled_with_delay_flag": 41,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 31,
+        "JFK": 31,
+        "LGA": 31
+      }
+    },
+    {
+      "month": "2025-04",
+      "scanned": 583950,
+      "scoped": 29474,
+      "canceled_with_delay_flag": 16,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 30,
+        "JFK": 30,
+        "LGA": 30
+      }
+    },
+    {
+      "month": "2025-05",
+      "scanned": 605648,
+      "scoped": 29434,
+      "canceled_with_delay_flag": 26,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 31,
+        "JFK": 31,
+        "LGA": 31
+      }
+    },
+    {
+      "month": "2025-06",
+      "scanned": 611575,
+      "scoped": 29153,
+      "canceled_with_delay_flag": 115,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 30,
+        "JFK": 30,
+        "LGA": 30
+      }
+    },
+    {
+      "month": "2025-07",
+      "scanned": 631428,
+      "scoped": 31436,
+      "canceled_with_delay_flag": 219,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 31,
+        "JFK": 31,
+        "LGA": 31
+      }
+    },
+    {
+      "month": "2025-08",
+      "scanned": 602378,
+      "scoped": 31102,
+      "canceled_with_delay_flag": 42,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 31,
+        "JFK": 31,
+        "LGA": 31
+      }
+    },
+    {
+      "month": "2025-09",
+      "scanned": 562439,
+      "scoped": 29900,
+      "canceled_with_delay_flag": 39,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 30,
+        "JFK": 30,
+        "LGA": 30
+      }
+    },
+    {
+      "month": "2025-10",
+      "scanned": 605844,
+      "scoped": 31508,
+      "canceled_with_delay_flag": 31,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 31,
+        "JFK": 31,
+        "LGA": 31
+      }
+    },
+    {
+      "month": "2025-11",
+      "scanned": 570550,
+      "scoped": 30606,
+      "canceled_with_delay_flag": 34,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 30,
+        "JFK": 30,
+        "LGA": 30
+      }
+    },
+    {
+      "month": "2025-12",
+      "scanned": 582304,
+      "scoped": 30869,
+      "canceled_with_delay_flag": 41,
+      "midnight_2400": 0,
+      "airport_days": {
+        "EWR": 31,
+        "JFK": 31,
+        "LGA": 31
+      }
+    }
+  ]
+}

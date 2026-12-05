@@ -1,0 +1,4 @@
+origin,scheduled,cancelled,delay_known,delay_missing,late_15,cancel_rate_pct,late_rate_pct
+EWR,120286,3028,117258,0,26158,2.5173,22.3081
+JFK,104760,2116,102644,0,21628,2.0199,21.0709
+LGA,135725,4123,131602,0,29254,3.0378,22.2291

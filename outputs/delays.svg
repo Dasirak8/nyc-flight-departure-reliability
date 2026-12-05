@@ -1,0 +1,629 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="822" viewBox="0 0 1110 822" role="img" aria-labelledby="title subtitle">
+<title id="title">Departures delayed 15+ minutes by scheduled departure time</title>
+<desc id="subtitle">Three weekday-by-hour heatmaps: EWR, JFK and LGA. The companion CSV contains exact counts and rates.</desc>
+<rect width="1110" height="822" fill="#fbfcfd"/>
+<g font-family="system-ui, sans-serif" fill="#182e40">
+<text x="28" y="31" font-size="13" font-weight="700" letter-spacing="1.2">NEW YORK CITY  /  REPORTING-CARRIER DOMESTIC FLIGHTS  /  2025</text>
+<text x="28" y="64" font-size="28" font-weight="750">Departures delayed 15+ minutes</text>
+<text x="28" y="89" font-size="14" >Local scheduled hour × weekday. Percent of non-cancelled flights with a reported delay flag; colored cells have at least 200 in the denominator.</text>
+<text x="28" y="126" font-size="19" font-weight="700">EWR</text>
+<text x="113" y="145" font-size="11" text-anchor="middle">00</text>
+<text x="153" y="145" font-size="11" text-anchor="middle">01</text>
+<text x="193" y="145" font-size="11" text-anchor="middle">02</text>
+<text x="233" y="145" font-size="11" text-anchor="middle">03</text>
+<text x="273" y="145" font-size="11" text-anchor="middle">04</text>
+<text x="313" y="145" font-size="11" text-anchor="middle">05</text>
+<text x="353" y="145" font-size="11" text-anchor="middle">06</text>
+<text x="393" y="145" font-size="11" text-anchor="middle">07</text>
+<text x="433" y="145" font-size="11" text-anchor="middle">08</text>
+<text x="473" y="145" font-size="11" text-anchor="middle">09</text>
+<text x="513" y="145" font-size="11" text-anchor="middle">10</text>
+<text x="553" y="145" font-size="11" text-anchor="middle">11</text>
+<text x="593" y="145" font-size="11" text-anchor="middle">12</text>
+<text x="633" y="145" font-size="11" text-anchor="middle">13</text>
+<text x="673" y="145" font-size="11" text-anchor="middle">14</text>
+<text x="713" y="145" font-size="11" text-anchor="middle">15</text>
+<text x="753" y="145" font-size="11" text-anchor="middle">16</text>
+<text x="793" y="145" font-size="11" text-anchor="middle">17</text>
+<text x="833" y="145" font-size="11" text-anchor="middle">18</text>
+<text x="873" y="145" font-size="11" text-anchor="middle">19</text>
+<text x="913" y="145" font-size="11" text-anchor="middle">20</text>
+<text x="953" y="145" font-size="11" text-anchor="middle">21</text>
+<text x="993" y="145" font-size="11" text-anchor="middle">22</text>
+<text x="1033" y="145" font-size="11" text-anchor="middle">23</text>
+<text x="33" y="165" font-size="12" >Mon</text>
+<rect x="94" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 05:00 • 10.9% • 338 non-cancelled flights with a reported delay flag • 346 scheduled</title></rect>
+<rect x="334" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 06:00 • 8.9% • 1,569 non-cancelled flights with a reported delay flag • 1,602 scheduled</title></rect>
+<rect x="374" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 07:00 • 11.9% • 1,308 non-cancelled flights with a reported delay flag • 1,324 scheduled</title></rect>
+<rect x="414" y="151" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Mon 08:00 • 14.0% • 881 non-cancelled flights with a reported delay flag • 895 scheduled</title></rect>
+<rect x="454" y="151" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Mon 09:00 • 14.8% • 1,075 non-cancelled flights with a reported delay flag • 1,087 scheduled</title></rect>
+<rect x="494" y="151" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Mon 10:00 • 17.3% • 1,106 non-cancelled flights with a reported delay flag • 1,117 scheduled</title></rect>
+<rect x="534" y="151" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Mon 11:00 • 17.4% • 977 non-cancelled flights with a reported delay flag • 992 scheduled</title></rect>
+<rect x="574" y="151" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Mon 12:00 • 19.8% • 697 non-cancelled flights with a reported delay flag • 701 scheduled</title></rect>
+<rect x="614" y="151" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Mon 13:00 • 17.9% • 959 non-cancelled flights with a reported delay flag • 978 scheduled</title></rect>
+<rect x="654" y="151" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Mon 14:00 • 26.1% • 1,075 non-cancelled flights with a reported delay flag • 1,110 scheduled</title></rect>
+<rect x="694" y="151" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Mon 15:00 • 27.9% • 1,053 non-cancelled flights with a reported delay flag • 1,095 scheduled</title></rect>
+<rect x="734" y="151" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Mon 16:00 • 29.6% • 1,147 non-cancelled flights with a reported delay flag • 1,191 scheduled</title></rect>
+<rect x="774" y="151" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Mon 17:00 • 33.1% • 909 non-cancelled flights with a reported delay flag • 939 scheduled</title></rect>
+<rect x="814" y="151" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Mon 18:00 • 32.8% • 1,089 non-cancelled flights with a reported delay flag • 1,126 scheduled</title></rect>
+<rect x="854" y="151" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Mon 19:00 • 35.9% • 1,038 non-cancelled flights with a reported delay flag • 1,093 scheduled</title></rect>
+<rect x="894" y="151" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Mon 20:00 • 34.7% • 885 non-cancelled flights with a reported delay flag • 940 scheduled</title></rect>
+<rect x="934" y="151" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Mon 21:00 • 31.8% • 865 non-cancelled flights with a reported delay flag • 934 scheduled</title></rect>
+<rect x="974" y="151" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Mon 22:00 • 41.1% • 224 non-cancelled flights with a reported delay flag • 249 scheduled</title></rect>
+<rect x="1014" y="151" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Mon 23:00 • 0.0% • 4 non-cancelled flights with a reported delay flag • 5 scheduled</title></rect>
+<text x="33" y="186" font-size="12" >Tue</text>
+<rect x="94" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 05:00 • 10.2% • 323 non-cancelled flights with a reported delay flag • 334 scheduled</title></rect>
+<rect x="334" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 06:00 • 8.0% • 1,537 non-cancelled flights with a reported delay flag • 1,559 scheduled</title></rect>
+<rect x="374" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 07:00 • 7.7% • 1,307 non-cancelled flights with a reported delay flag • 1,332 scheduled</title></rect>
+<rect x="414" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 08:00 • 9.7% • 873 non-cancelled flights with a reported delay flag • 891 scheduled</title></rect>
+<rect x="454" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 09:00 • 12.3% • 1,034 non-cancelled flights with a reported delay flag • 1,047 scheduled</title></rect>
+<rect x="494" y="172" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Tue 10:00 • 15.5% • 1,077 non-cancelled flights with a reported delay flag • 1,086 scheduled</title></rect>
+<rect x="534" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 11:00 • 12.1% • 937 non-cancelled flights with a reported delay flag • 951 scheduled</title></rect>
+<rect x="574" y="172" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Tue 12:00 • 14.1% • 618 non-cancelled flights with a reported delay flag • 628 scheduled</title></rect>
+<rect x="614" y="172" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Tue 13:00 • 16.6% • 915 non-cancelled flights with a reported delay flag • 927 scheduled</title></rect>
+<rect x="654" y="172" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Tue 14:00 • 16.3% • 1,067 non-cancelled flights with a reported delay flag • 1,085 scheduled</title></rect>
+<rect x="694" y="172" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Tue 15:00 • 20.2% • 1,070 non-cancelled flights with a reported delay flag • 1,093 scheduled</title></rect>
+<rect x="734" y="172" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Tue 16:00 • 20.6% • 1,121 non-cancelled flights with a reported delay flag • 1,149 scheduled</title></rect>
+<rect x="774" y="172" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Tue 17:00 • 22.7% • 867 non-cancelled flights with a reported delay flag • 877 scheduled</title></rect>
+<rect x="814" y="172" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Tue 18:00 • 21.6% • 1,077 non-cancelled flights with a reported delay flag • 1,097 scheduled</title></rect>
+<rect x="854" y="172" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Tue 19:00 • 25.7% • 1,050 non-cancelled flights with a reported delay flag • 1,072 scheduled</title></rect>
+<rect x="894" y="172" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Tue 20:00 • 26.8% • 882 non-cancelled flights with a reported delay flag • 898 scheduled</title></rect>
+<rect x="934" y="172" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Tue 21:00 • 23.2% • 874 non-cancelled flights with a reported delay flag • 901 scheduled</title></rect>
+<rect x="974" y="172" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Tue 22:00 • 36.0% • 200 non-cancelled flights with a reported delay flag • 208 scheduled</title></rect>
+<rect x="1014" y="172" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Tue 23:00 • 0.0% • 6 non-cancelled flights with a reported delay flag • 6 scheduled</title></rect>
+<text x="33" y="207" font-size="12" >Wed</text>
+<rect x="94" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 05:00 • 6.8% • 337 non-cancelled flights with a reported delay flag • 341 scheduled</title></rect>
+<rect x="334" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 06:00 • 6.0% • 1,542 non-cancelled flights with a reported delay flag • 1,562 scheduled</title></rect>
+<rect x="374" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 07:00 • 8.4% • 1,344 non-cancelled flights with a reported delay flag • 1,350 scheduled</title></rect>
+<rect x="414" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 08:00 • 8.8% • 920 non-cancelled flights with a reported delay flag • 924 scheduled</title></rect>
+<rect x="454" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 09:00 • 9.2% • 1,051 non-cancelled flights with a reported delay flag • 1,060 scheduled</title></rect>
+<rect x="494" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 10:00 • 11.8% • 1,065 non-cancelled flights with a reported delay flag • 1,071 scheduled</title></rect>
+<rect x="534" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 11:00 • 11.4% • 941 non-cancelled flights with a reported delay flag • 953 scheduled</title></rect>
+<rect x="574" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 12:00 • 12.6% • 652 non-cancelled flights with a reported delay flag • 657 scheduled</title></rect>
+<rect x="614" y="193" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Wed 13:00 • 15.5% • 917 non-cancelled flights with a reported delay flag • 925 scheduled</title></rect>
+<rect x="654" y="193" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Wed 14:00 • 18.0% • 1,088 non-cancelled flights with a reported delay flag • 1,098 scheduled</title></rect>
+<rect x="694" y="193" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Wed 15:00 • 21.7% • 1,099 non-cancelled flights with a reported delay flag • 1,112 scheduled</title></rect>
+<rect x="734" y="193" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Wed 16:00 • 20.5% • 1,137 non-cancelled flights with a reported delay flag • 1,158 scheduled</title></rect>
+<rect x="774" y="193" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Wed 17:00 • 24.8% • 867 non-cancelled flights with a reported delay flag • 882 scheduled</title></rect>
+<rect x="814" y="193" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Wed 18:00 • 25.1% • 1,071 non-cancelled flights with a reported delay flag • 1,092 scheduled</title></rect>
+<rect x="854" y="193" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Wed 19:00 • 29.3% • 1,078 non-cancelled flights with a reported delay flag • 1,103 scheduled</title></rect>
+<rect x="894" y="193" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Wed 20:00 • 32.1% • 888 non-cancelled flights with a reported delay flag • 909 scheduled</title></rect>
+<rect x="934" y="193" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Wed 21:00 • 29.4% • 875 non-cancelled flights with a reported delay flag • 907 scheduled</title></rect>
+<rect x="974" y="193" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Wed 22:00 • 36.8% • 209 non-cancelled flights with a reported delay flag • 219 scheduled</title></rect>
+<rect x="1014" y="193" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Wed 23:00 • 33.3% • 9 non-cancelled flights with a reported delay flag • 9 scheduled</title></rect>
+<text x="33" y="228" font-size="12" >Thu</text>
+<rect x="94" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="214" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Thu 05:00 • 7.8% • 347 non-cancelled flights with a reported delay flag • 352 scheduled</title></rect>
+<rect x="334" y="214" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Thu 06:00 • 7.3% • 1,583 non-cancelled flights with a reported delay flag • 1,598 scheduled</title></rect>
+<rect x="374" y="214" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Thu 07:00 • 10.0% • 1,315 non-cancelled flights with a reported delay flag • 1,327 scheduled</title></rect>
+<rect x="414" y="214" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Thu 08:00 • 11.7% • 878 non-cancelled flights with a reported delay flag • 889 scheduled</title></rect>
+<rect x="454" y="214" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Thu 09:00 • 15.5% • 1,058 non-cancelled flights with a reported delay flag • 1,069 scheduled</title></rect>
+<rect x="494" y="214" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Thu 10:00 • 19.5% • 1,127 non-cancelled flights with a reported delay flag • 1,133 scheduled</title></rect>
+<rect x="534" y="214" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Thu 11:00 • 19.7% • 978 non-cancelled flights with a reported delay flag • 997 scheduled</title></rect>
+<rect x="574" y="214" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Thu 12:00 • 24.6% • 684 non-cancelled flights with a reported delay flag • 688 scheduled</title></rect>
+<rect x="614" y="214" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Thu 13:00 • 23.7% • 958 non-cancelled flights with a reported delay flag • 977 scheduled</title></rect>
+<rect x="654" y="214" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Thu 14:00 • 30.4% • 1,053 non-cancelled flights with a reported delay flag • 1,091 scheduled</title></rect>
+<rect x="694" y="214" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Thu 15:00 • 33.7% • 1,043 non-cancelled flights with a reported delay flag • 1,082 scheduled</title></rect>
+<rect x="734" y="214" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Thu 16:00 • 33.8% • 1,115 non-cancelled flights with a reported delay flag • 1,175 scheduled</title></rect>
+<rect x="774" y="214" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Thu 17:00 • 33.2% • 874 non-cancelled flights with a reported delay flag • 907 scheduled</title></rect>
+<rect x="814" y="214" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Thu 18:00 • 38.0% • 1,041 non-cancelled flights with a reported delay flag • 1,103 scheduled</title></rect>
+<rect x="854" y="214" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Thu 19:00 • 45.7% • 1,040 non-cancelled flights with a reported delay flag • 1,081 scheduled</title></rect>
+<rect x="894" y="214" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Thu 20:00 • 47.3% • 857 non-cancelled flights with a reported delay flag • 897 scheduled</title></rect>
+<rect x="934" y="214" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Thu 21:00 • 46.3% • 845 non-cancelled flights with a reported delay flag • 905 scheduled</title></rect>
+<rect x="974" y="214" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Thu 22:00 • 49.3% • 213 non-cancelled flights with a reported delay flag • 237 scheduled</title></rect>
+<rect x="1014" y="214" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Thu 23:00 • 25.0% • 12 non-cancelled flights with a reported delay flag • 13 scheduled</title></rect>
+<text x="33" y="249" font-size="12" >Fri</text>
+<rect x="94" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 05:00 • 6.2% • 340 non-cancelled flights with a reported delay flag • 345 scheduled</title></rect>
+<rect x="334" y="235" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Fri 06:00 • 9.7% • 1,581 non-cancelled flights with a reported delay flag • 1,607 scheduled</title></rect>
+<rect x="374" y="235" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Fri 07:00 • 12.1% • 1,293 non-cancelled flights with a reported delay flag • 1,313 scheduled</title></rect>
+<rect x="414" y="235" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Fri 08:00 • 13.5% • 897 non-cancelled flights with a reported delay flag • 902 scheduled</title></rect>
+<rect x="454" y="235" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Fri 09:00 • 13.6% • 1,068 non-cancelled flights with a reported delay flag • 1,086 scheduled</title></rect>
+<rect x="494" y="235" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Fri 10:00 • 18.0% • 1,106 non-cancelled flights with a reported delay flag • 1,121 scheduled</title></rect>
+<rect x="534" y="235" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Fri 11:00 • 17.8% • 966 non-cancelled flights with a reported delay flag • 973 scheduled</title></rect>
+<rect x="574" y="235" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Fri 12:00 • 20.6% • 690 non-cancelled flights with a reported delay flag • 702 scheduled</title></rect>
+<rect x="614" y="235" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Fri 13:00 • 22.6% • 972 non-cancelled flights with a reported delay flag • 990 scheduled</title></rect>
+<rect x="654" y="235" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Fri 14:00 • 23.9% • 1,055 non-cancelled flights with a reported delay flag • 1,071 scheduled</title></rect>
+<rect x="694" y="235" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Fri 15:00 • 29.5% • 1,098 non-cancelled flights with a reported delay flag • 1,118 scheduled</title></rect>
+<rect x="734" y="235" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Fri 16:00 • 26.8% • 1,153 non-cancelled flights with a reported delay flag • 1,182 scheduled</title></rect>
+<rect x="774" y="235" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Fri 17:00 • 32.8% • 886 non-cancelled flights with a reported delay flag • 920 scheduled</title></rect>
+<rect x="814" y="235" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Fri 18:00 • 29.9% • 1,094 non-cancelled flights with a reported delay flag • 1,124 scheduled</title></rect>
+<rect x="854" y="235" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Fri 19:00 • 35.9% • 1,032 non-cancelled flights with a reported delay flag • 1,068 scheduled</title></rect>
+<rect x="894" y="235" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Fri 20:00 • 33.4% • 874 non-cancelled flights with a reported delay flag • 904 scheduled</title></rect>
+<rect x="934" y="235" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Fri 21:00 • 33.3% • 892 non-cancelled flights with a reported delay flag • 921 scheduled</title></rect>
+<rect x="974" y="235" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Fri 22:00 • 40.1% • 222 non-cancelled flights with a reported delay flag • 238 scheduled</title></rect>
+<rect x="1014" y="235" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Fri 23:00 • 50.0% • 6 non-cancelled flights with a reported delay flag • 6 scheduled</title></rect>
+<text x="33" y="270" font-size="12" >Sat</text>
+<rect x="94" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="256" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sat 05:00 • 7.3% • 371 non-cancelled flights with a reported delay flag • 380 scheduled</title></rect>
+<rect x="334" y="256" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sat 06:00 • 10.6% • 1,438 non-cancelled flights with a reported delay flag • 1,468 scheduled</title></rect>
+<rect x="374" y="256" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sat 07:00 • 12.9% • 1,170 non-cancelled flights with a reported delay flag • 1,191 scheduled</title></rect>
+<rect x="414" y="256" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sat 08:00 • 16.0% • 576 non-cancelled flights with a reported delay flag • 587 scheduled</title></rect>
+<rect x="454" y="256" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sat 09:00 • 13.9% • 877 non-cancelled flights with a reported delay flag • 893 scheduled</title></rect>
+<rect x="494" y="256" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sat 10:00 • 20.2% • 1,054 non-cancelled flights with a reported delay flag • 1,060 scheduled</title></rect>
+<rect x="534" y="256" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sat 11:00 • 24.2% • 947 non-cancelled flights with a reported delay flag • 957 scheduled</title></rect>
+<rect x="574" y="256" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sat 12:00 • 22.8% • 596 non-cancelled flights with a reported delay flag • 601 scheduled</title></rect>
+<rect x="614" y="256" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sat 13:00 • 26.8% • 791 non-cancelled flights with a reported delay flag • 806 scheduled</title></rect>
+<rect x="654" y="256" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sat 14:00 • 28.6% • 917 non-cancelled flights with a reported delay flag • 935 scheduled</title></rect>
+<rect x="694" y="256" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sat 15:00 • 25.9% • 862 non-cancelled flights with a reported delay flag • 882 scheduled</title></rect>
+<rect x="734" y="256" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sat 16:00 • 29.8% • 1,038 non-cancelled flights with a reported delay flag • 1,083 scheduled</title></rect>
+<rect x="774" y="256" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sat 17:00 • 30.9% • 784 non-cancelled flights with a reported delay flag • 805 scheduled</title></rect>
+<rect x="814" y="256" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sat 18:00 • 31.3% • 958 non-cancelled flights with a reported delay flag • 989 scheduled</title></rect>
+<rect x="854" y="256" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Sat 19:00 • 34.6% • 871 non-cancelled flights with a reported delay flag • 900 scheduled</title></rect>
+<rect x="894" y="256" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Sat 20:00 • 35.0% • 785 non-cancelled flights with a reported delay flag • 821 scheduled</title></rect>
+<rect x="934" y="256" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sat 21:00 • 33.3% • 815 non-cancelled flights with a reported delay flag • 858 scheduled</title></rect>
+<rect x="974" y="256" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Sat 22:00 • 36.4% • 239 non-cancelled flights with a reported delay flag • 255 scheduled</title></rect>
+<rect x="1014" y="256" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Sat 23:00 • 12.5% • 8 non-cancelled flights with a reported delay flag • 9 scheduled</title></rect>
+<text x="33" y="291" font-size="12" >Sun</text>
+<rect x="94" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="277" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sun 05:00 • 11.8% • 356 non-cancelled flights with a reported delay flag • 365 scheduled</title></rect>
+<rect x="334" y="277" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sun 06:00 • 11.7% • 1,528 non-cancelled flights with a reported delay flag • 1,555 scheduled</title></rect>
+<rect x="374" y="277" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sun 07:00 • 14.5% • 1,294 non-cancelled flights with a reported delay flag • 1,308 scheduled</title></rect>
+<rect x="414" y="277" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sun 08:00 • 15.8% • 842 non-cancelled flights with a reported delay flag • 858 scheduled</title></rect>
+<rect x="454" y="277" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sun 09:00 • 16.9% • 1,056 non-cancelled flights with a reported delay flag • 1,069 scheduled</title></rect>
+<rect x="494" y="277" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sun 10:00 • 23.1% • 1,107 non-cancelled flights with a reported delay flag • 1,124 scheduled</title></rect>
+<rect x="534" y="277" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sun 11:00 • 21.9% • 955 non-cancelled flights with a reported delay flag • 977 scheduled</title></rect>
+<rect x="574" y="277" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sun 12:00 • 25.7% • 676 non-cancelled flights with a reported delay flag • 693 scheduled</title></rect>
+<rect x="614" y="277" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sun 13:00 • 26.5% • 944 non-cancelled flights with a reported delay flag • 971 scheduled</title></rect>
+<rect x="654" y="277" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sun 14:00 • 27.5% • 1,012 non-cancelled flights with a reported delay flag • 1,056 scheduled</title></rect>
+<rect x="694" y="277" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sun 15:00 • 30.5% • 1,014 non-cancelled flights with a reported delay flag • 1,073 scheduled</title></rect>
+<rect x="734" y="277" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Sun 16:00 • 33.6% • 1,104 non-cancelled flights with a reported delay flag • 1,174 scheduled</title></rect>
+<rect x="774" y="277" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Sun 17:00 • 38.0% • 882 non-cancelled flights with a reported delay flag • 940 scheduled</title></rect>
+<rect x="814" y="277" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Sun 18:00 • 35.5% • 1,038 non-cancelled flights with a reported delay flag • 1,120 scheduled</title></rect>
+<rect x="854" y="277" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Sun 19:00 • 41.0% • 1,018 non-cancelled flights with a reported delay flag • 1,082 scheduled</title></rect>
+<rect x="894" y="277" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Sun 20:00 • 41.9% • 852 non-cancelled flights with a reported delay flag • 906 scheduled</title></rect>
+<rect x="934" y="277" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Sun 21:00 • 41.8% • 846 non-cancelled flights with a reported delay flag • 930 scheduled</title></rect>
+<rect x="974" y="277" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>EWR Sun 22:00 • 49.0% • 247 non-cancelled flights with a reported delay flag • 273 scheduled</title></rect>
+<rect x="1014" y="277" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Sun 23:00 • 30.0% • 20 non-cancelled flights with a reported delay flag • 23 scheduled</title></rect>
+<text x="28" y="335" font-size="19" font-weight="700">JFK</text>
+<text x="113" y="354" font-size="11" text-anchor="middle">00</text>
+<text x="153" y="354" font-size="11" text-anchor="middle">01</text>
+<text x="193" y="354" font-size="11" text-anchor="middle">02</text>
+<text x="233" y="354" font-size="11" text-anchor="middle">03</text>
+<text x="273" y="354" font-size="11" text-anchor="middle">04</text>
+<text x="313" y="354" font-size="11" text-anchor="middle">05</text>
+<text x="353" y="354" font-size="11" text-anchor="middle">06</text>
+<text x="393" y="354" font-size="11" text-anchor="middle">07</text>
+<text x="433" y="354" font-size="11" text-anchor="middle">08</text>
+<text x="473" y="354" font-size="11" text-anchor="middle">09</text>
+<text x="513" y="354" font-size="11" text-anchor="middle">10</text>
+<text x="553" y="354" font-size="11" text-anchor="middle">11</text>
+<text x="593" y="354" font-size="11" text-anchor="middle">12</text>
+<text x="633" y="354" font-size="11" text-anchor="middle">13</text>
+<text x="673" y="354" font-size="11" text-anchor="middle">14</text>
+<text x="713" y="354" font-size="11" text-anchor="middle">15</text>
+<text x="753" y="354" font-size="11" text-anchor="middle">16</text>
+<text x="793" y="354" font-size="11" text-anchor="middle">17</text>
+<text x="833" y="354" font-size="11" text-anchor="middle">18</text>
+<text x="873" y="354" font-size="11" text-anchor="middle">19</text>
+<text x="913" y="354" font-size="11" text-anchor="middle">20</text>
+<text x="953" y="354" font-size="11" text-anchor="middle">21</text>
+<text x="993" y="354" font-size="11" text-anchor="middle">22</text>
+<text x="1033" y="354" font-size="11" text-anchor="middle">23</text>
+<text x="33" y="374" font-size="12" >Mon</text>
+<rect x="94" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="360" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Mon 05:00 • 11.3% • 106 non-cancelled flights with a reported delay flag • 110 scheduled</title></rect>
+<rect x="334" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 06:00 • 10.7% • 1,016 non-cancelled flights with a reported delay flag • 1,027 scheduled</title></rect>
+<rect x="374" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 07:00 • 10.2% • 1,263 non-cancelled flights with a reported delay flag • 1,290 scheduled</title></rect>
+<rect x="414" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 08:00 • 11.8% • 1,319 non-cancelled flights with a reported delay flag • 1,341 scheduled</title></rect>
+<rect x="454" y="360" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Mon 09:00 • 14.6% • 1,034 non-cancelled flights with a reported delay flag • 1,047 scheduled</title></rect>
+<rect x="494" y="360" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Mon 10:00 • 19.0% • 448 non-cancelled flights with a reported delay flag • 452 scheduled</title></rect>
+<rect x="534" y="360" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Mon 11:00 • 17.5% • 1,117 non-cancelled flights with a reported delay flag • 1,127 scheduled</title></rect>
+<rect x="574" y="360" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Mon 12:00 • 18.3% • 657 non-cancelled flights with a reported delay flag • 663 scheduled</title></rect>
+<rect x="614" y="360" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Mon 13:00 • 21.9% • 729 non-cancelled flights with a reported delay flag • 735 scheduled</title></rect>
+<rect x="654" y="360" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Mon 14:00 • 29.0% • 753 non-cancelled flights with a reported delay flag • 774 scheduled</title></rect>
+<rect x="694" y="360" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Mon 15:00 • 30.0% • 1,056 non-cancelled flights with a reported delay flag • 1,085 scheduled</title></rect>
+<rect x="734" y="360" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Mon 16:00 • 25.4% • 902 non-cancelled flights with a reported delay flag • 917 scheduled</title></rect>
+<rect x="774" y="360" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Mon 17:00 • 29.8% • 1,022 non-cancelled flights with a reported delay flag • 1,048 scheduled</title></rect>
+<rect x="814" y="360" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Mon 18:00 • 31.1% • 762 non-cancelled flights with a reported delay flag • 779 scheduled</title></rect>
+<rect x="854" y="360" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Mon 19:00 • 30.8% • 920 non-cancelled flights with a reported delay flag • 949 scheduled</title></rect>
+<rect x="894" y="360" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Mon 20:00 • 33.8% • 786 non-cancelled flights with a reported delay flag • 828 scheduled</title></rect>
+<rect x="934" y="360" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Mon 21:00 • 33.6% • 780 non-cancelled flights with a reported delay flag • 808 scheduled</title></rect>
+<rect x="974" y="360" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Mon 22:00 • 36.3% • 314 non-cancelled flights with a reported delay flag • 330 scheduled</title></rect>
+<rect x="1014" y="360" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Mon 23:00 • 100.0% • 2 non-cancelled flights with a reported delay flag • 2 scheduled</title></rect>
+<text x="33" y="395" font-size="12" >Tue</text>
+<rect x="94" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="381" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Tue 05:00 • 8.9% • 101 non-cancelled flights with a reported delay flag • 101 scheduled</title></rect>
+<rect x="334" y="381" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Tue 06:00 • 11.5% • 991 non-cancelled flights with a reported delay flag • 999 scheduled</title></rect>
+<rect x="374" y="381" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Tue 07:00 • 8.2% • 1,245 non-cancelled flights with a reported delay flag • 1,257 scheduled</title></rect>
+<rect x="414" y="381" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Tue 08:00 • 11.2% • 1,315 non-cancelled flights with a reported delay flag • 1,323 scheduled</title></rect>
+<rect x="454" y="381" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Tue 09:00 • 10.2% • 980 non-cancelled flights with a reported delay flag • 987 scheduled</title></rect>
+<rect x="494" y="381" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Tue 10:00 • 13.6% • 420 non-cancelled flights with a reported delay flag • 427 scheduled</title></rect>
+<rect x="534" y="381" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Tue 11:00 • 14.0% • 1,155 non-cancelled flights with a reported delay flag • 1,160 scheduled</title></rect>
+<rect x="574" y="381" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Tue 12:00 • 15.4% • 635 non-cancelled flights with a reported delay flag • 639 scheduled</title></rect>
+<rect x="614" y="381" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Tue 13:00 • 19.9% • 693 non-cancelled flights with a reported delay flag • 696 scheduled</title></rect>
+<rect x="654" y="381" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Tue 14:00 • 23.1% • 759 non-cancelled flights with a reported delay flag • 765 scheduled</title></rect>
+<rect x="694" y="381" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Tue 15:00 • 21.9% • 1,033 non-cancelled flights with a reported delay flag • 1,052 scheduled</title></rect>
+<rect x="734" y="381" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Tue 16:00 • 18.1% • 882 non-cancelled flights with a reported delay flag • 896 scheduled</title></rect>
+<rect x="774" y="381" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Tue 17:00 • 22.1% • 1,010 non-cancelled flights with a reported delay flag • 1,026 scheduled</title></rect>
+<rect x="814" y="381" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Tue 18:00 • 25.7% • 713 non-cancelled flights with a reported delay flag • 723 scheduled</title></rect>
+<rect x="854" y="381" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Tue 19:00 • 26.4% • 841 non-cancelled flights with a reported delay flag • 862 scheduled</title></rect>
+<rect x="894" y="381" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Tue 20:00 • 28.4% • 744 non-cancelled flights with a reported delay flag • 759 scheduled</title></rect>
+<rect x="934" y="381" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Tue 21:00 • 26.8% • 653 non-cancelled flights with a reported delay flag • 672 scheduled</title></rect>
+<rect x="974" y="381" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Tue 22:00 • 29.5% • 302 non-cancelled flights with a reported delay flag • 310 scheduled</title></rect>
+<rect x="1014" y="381" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Tue 23:00 • 0.0% • 1 non-cancelled flights with a reported delay flag • 1 scheduled</title></rect>
+<text x="33" y="416" font-size="12" >Wed</text>
+<rect x="94" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="402" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Wed 05:00 • 7.7% • 104 non-cancelled flights with a reported delay flag • 106 scheduled</title></rect>
+<rect x="334" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 06:00 • 9.6% • 1,021 non-cancelled flights with a reported delay flag • 1,027 scheduled</title></rect>
+<rect x="374" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 07:00 • 6.7% • 1,262 non-cancelled flights with a reported delay flag • 1,271 scheduled</title></rect>
+<rect x="414" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 08:00 • 9.6% • 1,336 non-cancelled flights with a reported delay flag • 1,344 scheduled</title></rect>
+<rect x="454" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 09:00 • 9.7% • 974 non-cancelled flights with a reported delay flag • 978 scheduled</title></rect>
+<rect x="494" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 10:00 • 11.1% • 424 non-cancelled flights with a reported delay flag • 429 scheduled</title></rect>
+<rect x="534" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 11:00 • 12.4% • 1,147 non-cancelled flights with a reported delay flag • 1,152 scheduled</title></rect>
+<rect x="574" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 12:00 • 11.4% • 648 non-cancelled flights with a reported delay flag • 651 scheduled</title></rect>
+<rect x="614" y="402" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Wed 13:00 • 14.0% • 708 non-cancelled flights with a reported delay flag • 709 scheduled</title></rect>
+<rect x="654" y="402" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Wed 14:00 • 19.3% • 746 non-cancelled flights with a reported delay flag • 763 scheduled</title></rect>
+<rect x="694" y="402" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Wed 15:00 • 19.7% • 1,054 non-cancelled flights with a reported delay flag • 1,068 scheduled</title></rect>
+<rect x="734" y="402" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Wed 16:00 • 21.3% • 896 non-cancelled flights with a reported delay flag • 906 scheduled</title></rect>
+<rect x="774" y="402" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Wed 17:00 • 22.4% • 1,025 non-cancelled flights with a reported delay flag • 1,046 scheduled</title></rect>
+<rect x="814" y="402" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Wed 18:00 • 25.7% • 739 non-cancelled flights with a reported delay flag • 748 scheduled</title></rect>
+<rect x="854" y="402" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Wed 19:00 • 26.3% • 840 non-cancelled flights with a reported delay flag • 860 scheduled</title></rect>
+<rect x="894" y="402" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Wed 20:00 • 30.6% • 765 non-cancelled flights with a reported delay flag • 783 scheduled</title></rect>
+<rect x="934" y="402" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Wed 21:00 • 26.6% • 653 non-cancelled flights with a reported delay flag • 677 scheduled</title></rect>
+<rect x="974" y="402" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Wed 22:00 • 27.3% • 300 non-cancelled flights with a reported delay flag • 310 scheduled</title></rect>
+<rect x="1014" y="402" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Wed 23:00 • 0.0% • 2 non-cancelled flights with a reported delay flag • 2 scheduled</title></rect>
+<text x="33" y="437" font-size="12" >Thu</text>
+<rect x="94" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="423" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Thu 05:00 • 6.4% • 109 non-cancelled flights with a reported delay flag • 109 scheduled</title></rect>
+<rect x="334" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 06:00 • 7.7% • 1,009 non-cancelled flights with a reported delay flag • 1,017 scheduled</title></rect>
+<rect x="374" y="423" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Thu 07:00 • 6.4% • 1,288 non-cancelled flights with a reported delay flag • 1,300 scheduled</title></rect>
+<rect x="414" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 08:00 • 10.7% • 1,310 non-cancelled flights with a reported delay flag • 1,328 scheduled</title></rect>
+<rect x="454" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 09:00 • 13.2% • 1,019 non-cancelled flights with a reported delay flag • 1,025 scheduled</title></rect>
+<rect x="494" y="423" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Thu 10:00 • 15.4% • 441 non-cancelled flights with a reported delay flag • 445 scheduled</title></rect>
+<rect x="534" y="423" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Thu 11:00 • 14.0% • 1,130 non-cancelled flights with a reported delay flag • 1,132 scheduled</title></rect>
+<rect x="574" y="423" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Thu 12:00 • 16.3% • 649 non-cancelled flights with a reported delay flag • 656 scheduled</title></rect>
+<rect x="614" y="423" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Thu 13:00 • 20.6% • 725 non-cancelled flights with a reported delay flag • 733 scheduled</title></rect>
+<rect x="654" y="423" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Thu 14:00 • 27.8% • 738 non-cancelled flights with a reported delay flag • 759 scheduled</title></rect>
+<rect x="694" y="423" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Thu 15:00 • 27.0% • 1,051 non-cancelled flights with a reported delay flag • 1,083 scheduled</title></rect>
+<rect x="734" y="423" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Thu 16:00 • 26.0% • 873 non-cancelled flights with a reported delay flag • 901 scheduled</title></rect>
+<rect x="774" y="423" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Thu 17:00 • 30.2% • 982 non-cancelled flights with a reported delay flag • 1,017 scheduled</title></rect>
+<rect x="814" y="423" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Thu 18:00 • 36.2% • 746 non-cancelled flights with a reported delay flag • 770 scheduled</title></rect>
+<rect x="854" y="423" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Thu 19:00 • 36.5% • 902 non-cancelled flights with a reported delay flag • 931 scheduled</title></rect>
+<rect x="894" y="423" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Thu 20:00 • 38.7% • 786 non-cancelled flights with a reported delay flag • 820 scheduled</title></rect>
+<rect x="934" y="423" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>JFK Thu 21:00 • 41.0% • 761 non-cancelled flights with a reported delay flag • 795 scheduled</title></rect>
+<rect x="974" y="423" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>JFK Thu 22:00 • 44.5% • 310 non-cancelled flights with a reported delay flag • 318 scheduled</title></rect>
+<rect x="1014" y="423" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Thu 23:00 • 0.0% • 2 non-cancelled flights with a reported delay flag • 2 scheduled</title></rect>
+<text x="33" y="458" font-size="12" >Fri</text>
+<rect x="94" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="444" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Fri 05:00 • 7.5% • 106 non-cancelled flights with a reported delay flag • 106 scheduled</title></rect>
+<rect x="334" y="444" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Fri 06:00 • 10.1% • 994 non-cancelled flights with a reported delay flag • 1,008 scheduled</title></rect>
+<rect x="374" y="444" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Fri 07:00 • 9.8% • 1,273 non-cancelled flights with a reported delay flag • 1,292 scheduled</title></rect>
+<rect x="414" y="444" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Fri 08:00 • 9.7% • 1,318 non-cancelled flights with a reported delay flag • 1,335 scheduled</title></rect>
+<rect x="454" y="444" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Fri 09:00 • 14.5% • 1,007 non-cancelled flights with a reported delay flag • 1,017 scheduled</title></rect>
+<rect x="494" y="444" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Fri 10:00 • 17.7% • 446 non-cancelled flights with a reported delay flag • 448 scheduled</title></rect>
+<rect x="534" y="444" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Fri 11:00 • 16.2% • 1,115 non-cancelled flights with a reported delay flag • 1,128 scheduled</title></rect>
+<rect x="574" y="444" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Fri 12:00 • 15.2% • 645 non-cancelled flights with a reported delay flag • 652 scheduled</title></rect>
+<rect x="614" y="444" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Fri 13:00 • 22.9% • 724 non-cancelled flights with a reported delay flag • 736 scheduled</title></rect>
+<rect x="654" y="444" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Fri 14:00 • 25.6% • 750 non-cancelled flights with a reported delay flag • 766 scheduled</title></rect>
+<rect x="694" y="444" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Fri 15:00 • 28.1% • 1,074 non-cancelled flights with a reported delay flag • 1,086 scheduled</title></rect>
+<rect x="734" y="444" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Fri 16:00 • 24.5% • 893 non-cancelled flights with a reported delay flag • 908 scheduled</title></rect>
+<rect x="774" y="444" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Fri 17:00 • 26.8% • 1,018 non-cancelled flights with a reported delay flag • 1,047 scheduled</title></rect>
+<rect x="814" y="444" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Fri 18:00 • 31.3% • 757 non-cancelled flights with a reported delay flag • 775 scheduled</title></rect>
+<rect x="854" y="444" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Fri 19:00 • 29.1% • 911 non-cancelled flights with a reported delay flag • 945 scheduled</title></rect>
+<rect x="894" y="444" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Fri 20:00 • 31.5% • 785 non-cancelled flights with a reported delay flag • 829 scheduled</title></rect>
+<rect x="934" y="444" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Fri 21:00 • 32.8% • 774 non-cancelled flights with a reported delay flag • 813 scheduled</title></rect>
+<rect x="974" y="444" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Fri 22:00 • 37.1% • 302 non-cancelled flights with a reported delay flag • 317 scheduled</title></rect>
+<rect x="1014" y="444" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Fri 23:00 • 100.0% • 1 non-cancelled flights with a reported delay flag • 1 scheduled</title></rect>
+<text x="33" y="479" font-size="12" >Sat</text>
+<rect x="94" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="465" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Sat 05:00 • 7.5% • 106 non-cancelled flights with a reported delay flag • 109 scheduled</title></rect>
+<rect x="334" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 06:00 • 10.7% • 841 non-cancelled flights with a reported delay flag • 864 scheduled</title></rect>
+<rect x="374" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 07:00 • 10.3% • 1,174 non-cancelled flights with a reported delay flag • 1,206 scheduled</title></rect>
+<rect x="414" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 08:00 • 12.7% • 1,178 non-cancelled flights with a reported delay flag • 1,208 scheduled</title></rect>
+<rect x="454" y="465" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sat 09:00 • 14.2% • 900 non-cancelled flights with a reported delay flag • 908 scheduled</title></rect>
+<rect x="494" y="465" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sat 10:00 • 14.6% • 451 non-cancelled flights with a reported delay flag • 458 scheduled</title></rect>
+<rect x="534" y="465" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sat 11:00 • 15.1% • 1,056 non-cancelled flights with a reported delay flag • 1,066 scheduled</title></rect>
+<rect x="574" y="465" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sat 12:00 • 13.7% • 613 non-cancelled flights with a reported delay flag • 625 scheduled</title></rect>
+<rect x="614" y="465" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Sat 13:00 • 22.0% • 651 non-cancelled flights with a reported delay flag • 663 scheduled</title></rect>
+<rect x="654" y="465" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Sat 14:00 • 24.2% • 751 non-cancelled flights with a reported delay flag • 770 scheduled</title></rect>
+<rect x="694" y="465" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Sat 15:00 • 25.2% • 981 non-cancelled flights with a reported delay flag • 1,004 scheduled</title></rect>
+<rect x="734" y="465" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Sat 16:00 • 21.9% • 872 non-cancelled flights with a reported delay flag • 892 scheduled</title></rect>
+<rect x="774" y="465" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Sat 17:00 • 25.4% • 969 non-cancelled flights with a reported delay flag • 988 scheduled</title></rect>
+<rect x="814" y="465" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Sat 18:00 • 27.4% • 763 non-cancelled flights with a reported delay flag • 779 scheduled</title></rect>
+<rect x="854" y="465" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Sat 19:00 • 29.4% • 882 non-cancelled flights with a reported delay flag • 904 scheduled</title></rect>
+<rect x="894" y="465" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Sat 20:00 • 36.7% • 790 non-cancelled flights with a reported delay flag • 816 scheduled</title></rect>
+<rect x="934" y="465" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Sat 21:00 • 34.0% • 644 non-cancelled flights with a reported delay flag • 677 scheduled</title></rect>
+<rect x="974" y="465" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Sat 22:00 • 38.2% • 353 non-cancelled flights with a reported delay flag • 368 scheduled</title></rect>
+<rect x="1014" y="465" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Sat 23:00 • 0.0% • 3 non-cancelled flights with a reported delay flag • 3 scheduled</title></rect>
+<text x="33" y="500" font-size="12" >Sun</text>
+<rect x="94" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="486" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Sun 05:00 • 9.4% • 106 non-cancelled flights with a reported delay flag • 108 scheduled</title></rect>
+<rect x="334" y="486" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sun 06:00 • 10.0% • 1,008 non-cancelled flights with a reported delay flag • 1,024 scheduled</title></rect>
+<rect x="374" y="486" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sun 07:00 • 10.6% • 1,243 non-cancelled flights with a reported delay flag • 1,278 scheduled</title></rect>
+<rect x="414" y="486" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sun 08:00 • 14.5% • 1,321 non-cancelled flights with a reported delay flag • 1,347 scheduled</title></rect>
+<rect x="454" y="486" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sun 09:00 • 17.1% • 999 non-cancelled flights with a reported delay flag • 1,019 scheduled</title></rect>
+<rect x="494" y="486" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Sun 10:00 • 20.0% • 445 non-cancelled flights with a reported delay flag • 457 scheduled</title></rect>
+<rect x="534" y="486" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>JFK Sun 11:00 • 20.8% • 1,115 non-cancelled flights with a reported delay flag • 1,135 scheduled</title></rect>
+<rect x="574" y="486" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sun 12:00 • 18.4% • 640 non-cancelled flights with a reported delay flag • 650 scheduled</title></rect>
+<rect x="614" y="486" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Sun 13:00 • 27.8% • 723 non-cancelled flights with a reported delay flag • 744 scheduled</title></rect>
+<rect x="654" y="486" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Sun 14:00 • 31.9% • 752 non-cancelled flights with a reported delay flag • 775 scheduled</title></rect>
+<rect x="694" y="486" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Sun 15:00 • 34.2% • 1,044 non-cancelled flights with a reported delay flag • 1,088 scheduled</title></rect>
+<rect x="734" y="486" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Sun 16:00 • 29.0% • 863 non-cancelled flights with a reported delay flag • 893 scheduled</title></rect>
+<rect x="774" y="486" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>JFK Sun 17:00 • 28.6% • 995 non-cancelled flights with a reported delay flag • 1,026 scheduled</title></rect>
+<rect x="814" y="486" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>JFK Sun 18:00 • 37.7% • 770 non-cancelled flights with a reported delay flag • 797 scheduled</title></rect>
+<rect x="854" y="486" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>JFK Sun 19:00 • 40.9% • 893 non-cancelled flights with a reported delay flag • 940 scheduled</title></rect>
+<rect x="894" y="486" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>JFK Sun 20:00 • 44.6% • 840 non-cancelled flights with a reported delay flag • 884 scheduled</title></rect>
+<rect x="934" y="486" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>JFK Sun 21:00 • 43.0% • 774 non-cancelled flights with a reported delay flag • 814 scheduled</title></rect>
+<rect x="974" y="486" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>JFK Sun 22:00 • 47.9% • 307 non-cancelled flights with a reported delay flag • 325 scheduled</title></rect>
+<rect x="1014" y="486" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Sun 23:00 • 100.0% • 1 non-cancelled flights with a reported delay flag • 1 scheduled</title></rect>
+<text x="28" y="544" font-size="19" font-weight="700">LGA</text>
+<text x="113" y="563" font-size="11" text-anchor="middle">00</text>
+<text x="153" y="563" font-size="11" text-anchor="middle">01</text>
+<text x="193" y="563" font-size="11" text-anchor="middle">02</text>
+<text x="233" y="563" font-size="11" text-anchor="middle">03</text>
+<text x="273" y="563" font-size="11" text-anchor="middle">04</text>
+<text x="313" y="563" font-size="11" text-anchor="middle">05</text>
+<text x="353" y="563" font-size="11" text-anchor="middle">06</text>
+<text x="393" y="563" font-size="11" text-anchor="middle">07</text>
+<text x="433" y="563" font-size="11" text-anchor="middle">08</text>
+<text x="473" y="563" font-size="11" text-anchor="middle">09</text>
+<text x="513" y="563" font-size="11" text-anchor="middle">10</text>
+<text x="553" y="563" font-size="11" text-anchor="middle">11</text>
+<text x="593" y="563" font-size="11" text-anchor="middle">12</text>
+<text x="633" y="563" font-size="11" text-anchor="middle">13</text>
+<text x="673" y="563" font-size="11" text-anchor="middle">14</text>
+<text x="713" y="563" font-size="11" text-anchor="middle">15</text>
+<text x="753" y="563" font-size="11" text-anchor="middle">16</text>
+<text x="793" y="563" font-size="11" text-anchor="middle">17</text>
+<text x="833" y="563" font-size="11" text-anchor="middle">18</text>
+<text x="873" y="563" font-size="11" text-anchor="middle">19</text>
+<text x="913" y="563" font-size="11" text-anchor="middle">20</text>
+<text x="953" y="563" font-size="11" text-anchor="middle">21</text>
+<text x="993" y="563" font-size="11" text-anchor="middle">22</text>
+<text x="1033" y="563" font-size="11" text-anchor="middle">23</text>
+<text x="33" y="583" font-size="12" >Mon</text>
+<rect x="94" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="569" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Mon 05:00 • 3.7% • 107 non-cancelled flights with a reported delay flag • 111 scheduled</title></rect>
+<rect x="334" y="569" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Mon 06:00 • 7.2% • 1,589 non-cancelled flights with a reported delay flag • 1,660 scheduled</title></rect>
+<rect x="374" y="569" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Mon 07:00 • 9.3% • 1,518 non-cancelled flights with a reported delay flag • 1,562 scheduled</title></rect>
+<rect x="414" y="569" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Mon 08:00 • 11.8% • 1,235 non-cancelled flights with a reported delay flag • 1,263 scheduled</title></rect>
+<rect x="454" y="569" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Mon 09:00 • 15.7% • 1,359 non-cancelled flights with a reported delay flag • 1,386 scheduled</title></rect>
+<rect x="494" y="569" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Mon 10:00 • 16.9% • 1,150 non-cancelled flights with a reported delay flag • 1,159 scheduled</title></rect>
+<rect x="534" y="569" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Mon 11:00 • 20.6% • 1,347 non-cancelled flights with a reported delay flag • 1,358 scheduled</title></rect>
+<rect x="574" y="569" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Mon 12:00 • 21.6% • 1,162 non-cancelled flights with a reported delay flag • 1,176 scheduled</title></rect>
+<rect x="614" y="569" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Mon 13:00 • 23.7% • 1,160 non-cancelled flights with a reported delay flag • 1,181 scheduled</title></rect>
+<rect x="654" y="569" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Mon 14:00 • 29.8% • 1,292 non-cancelled flights with a reported delay flag • 1,331 scheduled</title></rect>
+<rect x="694" y="569" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Mon 15:00 • 35.2% • 1,551 non-cancelled flights with a reported delay flag • 1,593 scheduled</title></rect>
+<rect x="734" y="569" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Mon 16:00 • 33.1% • 1,015 non-cancelled flights with a reported delay flag • 1,063 scheduled</title></rect>
+<rect x="774" y="569" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Mon 17:00 • 34.6% • 1,234 non-cancelled flights with a reported delay flag • 1,300 scheduled</title></rect>
+<rect x="814" y="569" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Mon 18:00 • 34.9% • 1,363 non-cancelled flights with a reported delay flag • 1,442 scheduled</title></rect>
+<rect x="854" y="569" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Mon 19:00 • 35.7% • 1,187 non-cancelled flights with a reported delay flag • 1,268 scheduled</title></rect>
+<rect x="894" y="569" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Mon 20:00 • 35.9% • 1,071 non-cancelled flights with a reported delay flag • 1,160 scheduled</title></rect>
+<rect x="934" y="569" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Mon 21:00 • 34.3% • 688 non-cancelled flights with a reported delay flag • 758 scheduled</title></rect>
+<rect x="974" y="569" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Mon 22:00 • 44.9% • 98 non-cancelled flights with a reported delay flag • 107 scheduled</title></rect>
+<rect x="1014" y="569" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Mon 23:00 • 50.0% • 2 non-cancelled flights with a reported delay flag • 2 scheduled</title></rect>
+<text x="33" y="604" font-size="12" >Tue</text>
+<rect x="94" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="590" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Tue 05:00 • 9.3% • 108 non-cancelled flights with a reported delay flag • 109 scheduled</title></rect>
+<rect x="334" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 06:00 • 6.4% • 1,614 non-cancelled flights with a reported delay flag • 1,664 scheduled</title></rect>
+<rect x="374" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 07:00 • 6.0% • 1,528 non-cancelled flights with a reported delay flag • 1,555 scheduled</title></rect>
+<rect x="414" y="590" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Tue 08:00 • 11.1% • 1,242 non-cancelled flights with a reported delay flag • 1,261 scheduled</title></rect>
+<rect x="454" y="590" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Tue 09:00 • 14.4% • 1,358 non-cancelled flights with a reported delay flag • 1,382 scheduled</title></rect>
+<rect x="494" y="590" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Tue 10:00 • 16.6% • 1,154 non-cancelled flights with a reported delay flag • 1,166 scheduled</title></rect>
+<rect x="534" y="590" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Tue 11:00 • 17.0% • 1,352 non-cancelled flights with a reported delay flag • 1,359 scheduled</title></rect>
+<rect x="574" y="590" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Tue 12:00 • 18.3% • 1,169 non-cancelled flights with a reported delay flag • 1,177 scheduled</title></rect>
+<rect x="614" y="590" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Tue 13:00 • 18.7% • 1,160 non-cancelled flights with a reported delay flag • 1,170 scheduled</title></rect>
+<rect x="654" y="590" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Tue 14:00 • 24.7% • 1,306 non-cancelled flights with a reported delay flag • 1,324 scheduled</title></rect>
+<rect x="694" y="590" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Tue 15:00 • 27.8% • 1,553 non-cancelled flights with a reported delay flag • 1,582 scheduled</title></rect>
+<rect x="734" y="590" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Tue 16:00 • 28.8% • 1,033 non-cancelled flights with a reported delay flag • 1,056 scheduled</title></rect>
+<rect x="774" y="590" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Tue 17:00 • 32.4% • 1,273 non-cancelled flights with a reported delay flag • 1,301 scheduled</title></rect>
+<rect x="814" y="590" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Tue 18:00 • 30.8% • 1,398 non-cancelled flights with a reported delay flag • 1,442 scheduled</title></rect>
+<rect x="854" y="590" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Tue 19:00 • 30.4% • 1,193 non-cancelled flights with a reported delay flag • 1,238 scheduled</title></rect>
+<rect x="894" y="590" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Tue 20:00 • 32.1% • 1,081 non-cancelled flights with a reported delay flag • 1,140 scheduled</title></rect>
+<rect x="934" y="590" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Tue 21:00 • 31.2% • 703 non-cancelled flights with a reported delay flag • 745 scheduled</title></rect>
+<rect x="974" y="590" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Tue 22:00 • 31.0% • 100 non-cancelled flights with a reported delay flag • 100 scheduled</title></rect>
+<rect x="1014" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 23:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<text x="33" y="625" font-size="12" >Wed</text>
+<rect x="94" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="611" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Wed 05:00 • 6.4% • 109 non-cancelled flights with a reported delay flag • 109 scheduled</title></rect>
+<rect x="334" y="611" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Wed 06:00 • 4.0% • 1,646 non-cancelled flights with a reported delay flag • 1,670 scheduled</title></rect>
+<rect x="374" y="611" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Wed 07:00 • 6.7% • 1,564 non-cancelled flights with a reported delay flag • 1,581 scheduled</title></rect>
+<rect x="414" y="611" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Wed 08:00 • 8.1% • 1,268 non-cancelled flights with a reported delay flag • 1,278 scheduled</title></rect>
+<rect x="454" y="611" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Wed 09:00 • 10.7% • 1,366 non-cancelled flights with a reported delay flag • 1,382 scheduled</title></rect>
+<rect x="494" y="611" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Wed 10:00 • 11.3% • 1,160 non-cancelled flights with a reported delay flag • 1,166 scheduled</title></rect>
+<rect x="534" y="611" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Wed 11:00 • 11.9% • 1,367 non-cancelled flights with a reported delay flag • 1,377 scheduled</title></rect>
+<rect x="574" y="611" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Wed 12:00 • 14.0% • 1,175 non-cancelled flights with a reported delay flag • 1,185 scheduled</title></rect>
+<rect x="614" y="611" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Wed 13:00 • 14.9% • 1,164 non-cancelled flights with a reported delay flag • 1,178 scheduled</title></rect>
+<rect x="654" y="611" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Wed 14:00 • 21.9% • 1,294 non-cancelled flights with a reported delay flag • 1,321 scheduled</title></rect>
+<rect x="694" y="611" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Wed 15:00 • 24.1% • 1,558 non-cancelled flights with a reported delay flag • 1,596 scheduled</title></rect>
+<rect x="734" y="611" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Wed 16:00 • 26.4% • 1,029 non-cancelled flights with a reported delay flag • 1,058 scheduled</title></rect>
+<rect x="774" y="611" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Wed 17:00 • 30.5% • 1,236 non-cancelled flights with a reported delay flag • 1,295 scheduled</title></rect>
+<rect x="814" y="611" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Wed 18:00 • 33.5% • 1,369 non-cancelled flights with a reported delay flag • 1,427 scheduled</title></rect>
+<rect x="854" y="611" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Wed 19:00 • 32.6% • 1,144 non-cancelled flights with a reported delay flag • 1,215 scheduled</title></rect>
+<rect x="894" y="611" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Wed 20:00 • 31.9% • 1,062 non-cancelled flights with a reported delay flag • 1,132 scheduled</title></rect>
+<rect x="934" y="611" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Wed 21:00 • 31.5% • 688 non-cancelled flights with a reported delay flag • 740 scheduled</title></rect>
+<rect x="974" y="611" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Wed 22:00 • 40.4% • 104 non-cancelled flights with a reported delay flag • 109 scheduled</title></rect>
+<rect x="1014" y="611" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Wed 23:00 • 100.0% • 1 non-cancelled flights with a reported delay flag • 1 scheduled</title></rect>
+<text x="33" y="646" font-size="12" >Thu</text>
+<rect x="94" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="632" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Thu 05:00 • 3.8% • 104 non-cancelled flights with a reported delay flag • 107 scheduled</title></rect>
+<rect x="334" y="632" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Thu 06:00 • 5.2% • 1,613 non-cancelled flights with a reported delay flag • 1,646 scheduled</title></rect>
+<rect x="374" y="632" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Thu 07:00 • 6.9% • 1,525 non-cancelled flights with a reported delay flag • 1,546 scheduled</title></rect>
+<rect x="414" y="632" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Thu 08:00 • 8.4% • 1,219 non-cancelled flights with a reported delay flag • 1,241 scheduled</title></rect>
+<rect x="454" y="632" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Thu 09:00 • 11.1% • 1,363 non-cancelled flights with a reported delay flag • 1,373 scheduled</title></rect>
+<rect x="494" y="632" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Thu 10:00 • 15.3% • 1,142 non-cancelled flights with a reported delay flag • 1,156 scheduled</title></rect>
+<rect x="534" y="632" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Thu 11:00 • 16.7% • 1,338 non-cancelled flights with a reported delay flag • 1,355 scheduled</title></rect>
+<rect x="574" y="632" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Thu 12:00 • 17.9% • 1,135 non-cancelled flights with a reported delay flag • 1,158 scheduled</title></rect>
+<rect x="614" y="632" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Thu 13:00 • 21.0% • 1,135 non-cancelled flights with a reported delay flag • 1,165 scheduled</title></rect>
+<rect x="654" y="632" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Thu 14:00 • 27.1% • 1,244 non-cancelled flights with a reported delay flag • 1,293 scheduled</title></rect>
+<rect x="694" y="632" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Thu 15:00 • 32.4% • 1,489 non-cancelled flights with a reported delay flag • 1,552 scheduled</title></rect>
+<rect x="734" y="632" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Thu 16:00 • 35.1% • 986 non-cancelled flights with a reported delay flag • 1,035 scheduled</title></rect>
+<rect x="774" y="632" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Thu 17:00 • 37.7% • 1,200 non-cancelled flights with a reported delay flag • 1,270 scheduled</title></rect>
+<rect x="814" y="632" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>LGA Thu 18:00 • 40.6% • 1,307 non-cancelled flights with a reported delay flag • 1,405 scheduled</title></rect>
+<rect x="854" y="632" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>LGA Thu 19:00 • 40.4% • 1,123 non-cancelled flights with a reported delay flag • 1,224 scheduled</title></rect>
+<rect x="894" y="632" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>LGA Thu 20:00 • 45.9% • 1,025 non-cancelled flights with a reported delay flag • 1,121 scheduled</title></rect>
+<rect x="934" y="632" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>LGA Thu 21:00 • 49.6% • 670 non-cancelled flights with a reported delay flag • 739 scheduled</title></rect>
+<rect x="974" y="632" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Thu 22:00 • 58.7% • 104 non-cancelled flights with a reported delay flag • 107 scheduled</title></rect>
+<rect x="1014" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 23:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<text x="33" y="667" font-size="12" >Fri</text>
+<rect x="94" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="653" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Fri 05:00 • 4.8% • 104 non-cancelled flights with a reported delay flag • 108 scheduled</title></rect>
+<rect x="334" y="653" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Fri 06:00 • 5.9% • 1,602 non-cancelled flights with a reported delay flag • 1,636 scheduled</title></rect>
+<rect x="374" y="653" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Fri 07:00 • 7.4% • 1,517 non-cancelled flights with a reported delay flag • 1,552 scheduled</title></rect>
+<rect x="414" y="653" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Fri 08:00 • 13.7% • 1,222 non-cancelled flights with a reported delay flag • 1,243 scheduled</title></rect>
+<rect x="454" y="653" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Fri 09:00 • 14.3% • 1,354 non-cancelled flights with a reported delay flag • 1,370 scheduled</title></rect>
+<rect x="494" y="653" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Fri 10:00 • 15.6% • 1,139 non-cancelled flights with a reported delay flag • 1,150 scheduled</title></rect>
+<rect x="534" y="653" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Fri 11:00 • 18.7% • 1,336 non-cancelled flights with a reported delay flag • 1,361 scheduled</title></rect>
+<rect x="574" y="653" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Fri 12:00 • 22.7% • 1,144 non-cancelled flights with a reported delay flag • 1,161 scheduled</title></rect>
+<rect x="614" y="653" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Fri 13:00 • 21.0% • 1,155 non-cancelled flights with a reported delay flag • 1,181 scheduled</title></rect>
+<rect x="654" y="653" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Fri 14:00 • 27.3% • 1,276 non-cancelled flights with a reported delay flag • 1,314 scheduled</title></rect>
+<rect x="694" y="653" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Fri 15:00 • 30.3% • 1,538 non-cancelled flights with a reported delay flag • 1,577 scheduled</title></rect>
+<rect x="734" y="653" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Fri 16:00 • 32.1% • 1,014 non-cancelled flights with a reported delay flag • 1,051 scheduled</title></rect>
+<rect x="774" y="653" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Fri 17:00 • 33.9% • 1,236 non-cancelled flights with a reported delay flag • 1,291 scheduled</title></rect>
+<rect x="814" y="653" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Fri 18:00 • 34.2% • 1,363 non-cancelled flights with a reported delay flag • 1,425 scheduled</title></rect>
+<rect x="854" y="653" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Fri 19:00 • 34.1% • 1,180 non-cancelled flights with a reported delay flag • 1,252 scheduled</title></rect>
+<rect x="894" y="653" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Fri 20:00 • 34.0% • 1,049 non-cancelled flights with a reported delay flag • 1,125 scheduled</title></rect>
+<rect x="934" y="653" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Fri 21:00 • 35.1% • 695 non-cancelled flights with a reported delay flag • 746 scheduled</title></rect>
+<rect x="974" y="653" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Fri 22:00 • 40.0% • 105 non-cancelled flights with a reported delay flag • 109 scheduled</title></rect>
+<rect x="1014" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 23:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<text x="33" y="688" font-size="12" >Sat</text>
+<rect x="94" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="674" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sat 05:00 • 8.6% • 70 non-cancelled flights with a reported delay flag • 71 scheduled</title></rect>
+<rect x="334" y="674" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sat 06:00 • 7.8% • 895 non-cancelled flights with a reported delay flag • 924 scheduled</title></rect>
+<rect x="374" y="674" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sat 07:00 • 7.8% • 1,291 non-cancelled flights with a reported delay flag • 1,349 scheduled</title></rect>
+<rect x="414" y="674" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sat 08:00 • 11.5% • 766 non-cancelled flights with a reported delay flag • 787 scheduled</title></rect>
+<rect x="454" y="674" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sat 09:00 • 12.9% • 1,052 non-cancelled flights with a reported delay flag • 1,066 scheduled</title></rect>
+<rect x="494" y="674" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sat 10:00 • 16.0% • 929 non-cancelled flights with a reported delay flag • 939 scheduled</title></rect>
+<rect x="534" y="674" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sat 11:00 • 16.5% • 1,079 non-cancelled flights with a reported delay flag • 1,085 scheduled</title></rect>
+<rect x="574" y="674" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sat 12:00 • 18.5% • 795 non-cancelled flights with a reported delay flag • 803 scheduled</title></rect>
+<rect x="614" y="674" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sat 13:00 • 20.6% • 775 non-cancelled flights with a reported delay flag • 789 scheduled</title></rect>
+<rect x="654" y="674" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sat 14:00 • 21.5% • 854 non-cancelled flights with a reported delay flag • 865 scheduled</title></rect>
+<rect x="694" y="674" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sat 15:00 • 24.4% • 1,085 non-cancelled flights with a reported delay flag • 1,098 scheduled</title></rect>
+<rect x="734" y="674" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Sat 16:00 • 27.5% • 757 non-cancelled flights with a reported delay flag • 770 scheduled</title></rect>
+<rect x="774" y="674" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sat 17:00 • 22.6% • 938 non-cancelled flights with a reported delay flag • 950 scheduled</title></rect>
+<rect x="814" y="674" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Sat 18:00 • 28.3% • 573 non-cancelled flights with a reported delay flag • 579 scheduled</title></rect>
+<rect x="854" y="674" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sat 19:00 • 23.5% • 374 non-cancelled flights with a reported delay flag • 381 scheduled</title></rect>
+<rect x="894" y="674" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Sat 20:00 • 29.6% • 223 non-cancelled flights with a reported delay flag • 229 scheduled</title></rect>
+<rect x="934" y="674" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sat 21:00 • 24.3% • 111 non-cancelled flights with a reported delay flag • 114 scheduled</title></rect>
+<rect x="974" y="674" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sat 22:00 • 32.2% • 90 non-cancelled flights with a reported delay flag • 92 scheduled</title></rect>
+<rect x="1014" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 23:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<text x="33" y="709" font-size="12" >Sun</text>
+<rect x="94" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 00:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="134" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 01:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="174" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 02:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="214" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 03:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="254" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 04:00 • no rate • 0 non-cancelled flights with a reported delay flag • 0 scheduled</title></rect>
+<rect x="294" y="695" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sun 05:00 • 6.0% • 84 non-cancelled flights with a reported delay flag • 86 scheduled</title></rect>
+<rect x="334" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 06:00 • 7.2% • 1,089 non-cancelled flights with a reported delay flag • 1,118 scheduled</title></rect>
+<rect x="374" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 07:00 • 8.7% • 1,292 non-cancelled flights with a reported delay flag • 1,314 scheduled</title></rect>
+<rect x="414" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 08:00 • 9.1% • 923 non-cancelled flights with a reported delay flag • 947 scheduled</title></rect>
+<rect x="454" y="695" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sun 09:00 • 14.2% • 1,122 non-cancelled flights with a reported delay flag • 1,148 scheduled</title></rect>
+<rect x="494" y="695" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sun 10:00 • 15.4% • 999 non-cancelled flights with a reported delay flag • 1,013 scheduled</title></rect>
+<rect x="534" y="695" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sun 11:00 • 18.1% • 1,241 non-cancelled flights with a reported delay flag • 1,258 scheduled</title></rect>
+<rect x="574" y="695" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sun 12:00 • 17.9% • 1,148 non-cancelled flights with a reported delay flag • 1,172 scheduled</title></rect>
+<rect x="614" y="695" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sun 13:00 • 23.9% • 1,172 non-cancelled flights with a reported delay flag • 1,198 scheduled</title></rect>
+<rect x="654" y="695" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sun 14:00 • 26.3% • 1,257 non-cancelled flights with a reported delay flag • 1,292 scheduled</title></rect>
+<rect x="694" y="695" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Sun 15:00 • 34.6% • 1,527 non-cancelled flights with a reported delay flag • 1,584 scheduled</title></rect>
+<rect x="734" y="695" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Sun 16:00 • 33.4% • 993 non-cancelled flights with a reported delay flag • 1,054 scheduled</title></rect>
+<rect x="774" y="695" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Sun 17:00 • 38.3% • 1,230 non-cancelled flights with a reported delay flag • 1,300 scheduled</title></rect>
+<rect x="814" y="695" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Sun 18:00 • 39.2% • 1,333 non-cancelled flights with a reported delay flag • 1,434 scheduled</title></rect>
+<rect x="854" y="695" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>LGA Sun 19:00 • 39.6% • 1,169 non-cancelled flights with a reported delay flag • 1,259 scheduled</title></rect>
+<rect x="894" y="695" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>LGA Sun 20:00 • 40.8% • 1,048 non-cancelled flights with a reported delay flag • 1,160 scheduled</title></rect>
+<rect x="934" y="695" width="38" height="19" rx="2" fill="#163447" stroke="none"><title>LGA Sun 21:00 • 42.2% • 714 non-cancelled flights with a reported delay flag • 771 scheduled</title></rect>
+<rect x="974" y="695" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sun 22:00 • 56.8% • 95 non-cancelled flights with a reported delay flag • 109 scheduled</title></rect>
+<rect x="1014" y="695" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sun 23:00 • 100.0% • 1 non-cancelled flights with a reported delay flag • 1 scheduled</title></rect>
+<rect x="28" y="743" width="69" height="13" rx="2" fill="#e6f2ed"/>
+<text x="28" y="775" font-size="11" >0.0%</text>
+<rect x="99" y="743" width="69" height="13" rx="2" fill="#bedfd1"/>
+<text x="99" y="775" font-size="11" >6.7%</text>
+<rect x="170" y="743" width="69" height="13" rx="2" fill="#8ac7b8"/>
+<text x="170" y="775" font-size="11" >13.3%</text>
+<rect x="241" y="743" width="69" height="13" rx="2" fill="#52a59e"/>
+<text x="241" y="775" font-size="11" >20.0%</text>
+<rect x="312" y="743" width="69" height="13" rx="2" fill="#287e82"/>
+<text x="312" y="775" font-size="11" >26.7%</text>
+<rect x="383" y="743" width="69" height="13" rx="2" fill="#1a5362"/>
+<text x="383" y="775" font-size="11" >33.3%</text>
+<rect x="454" y="743" width="69" height="13" rx="2" fill="#163447"/>
+<text x="454" y="775" font-size="11" >40.0%+</text>
+<rect x="586" y="743" width="15" height="13" rx="2" fill="#dce5eb" stroke="none"/>
+<text x="608" y="754" font-size="12" >Below volume threshold</text>
+<rect x="811" y="743" width="15" height="13" rx="2" fill="#fbfcfd" stroke="#dce5eb"/>
+<text x="833" y="754" font-size="12" >No scheduled flights</text>
+<text x="28" y="804" font-size="12" >Source: U.S. Bureau of Transportation Statistics  ·  Exact counts and rates: outputs/weekday_hour.csv</text>
+</g>
+</svg>

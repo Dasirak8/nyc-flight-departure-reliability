@@ -1,0 +1,9 @@
+cache/
+work/
+replay/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite-*
+*.part
+.venv/

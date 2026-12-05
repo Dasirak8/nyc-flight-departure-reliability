@@ -1,0 +1,629 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="822" viewBox="0 0 1110 822" role="img" aria-labelledby="title subtitle">
+<title id="title">Flight cancellations by scheduled departure time</title>
+<desc id="subtitle">Three weekday-by-hour heatmaps: EWR, JFK and LGA. The companion CSV contains exact counts and rates.</desc>
+<rect width="1110" height="822" fill="#fbfcfd"/>
+<g font-family="system-ui, sans-serif" fill="#182e40">
+<text x="28" y="31" font-size="13" font-weight="700" letter-spacing="1.2">NEW YORK CITY  /  REPORTING-CARRIER DOMESTIC FLIGHTS  /  2025</text>
+<text x="28" y="64" font-size="28" font-weight="750">Flight cancellations</text>
+<text x="28" y="89" font-size="14" >Local scheduled hour × weekday. Percent of scheduled flights; colored cells have at least 200 in the denominator.</text>
+<text x="28" y="126" font-size="19" font-weight="700">EWR</text>
+<text x="113" y="145" font-size="11" text-anchor="middle">00</text>
+<text x="153" y="145" font-size="11" text-anchor="middle">01</text>
+<text x="193" y="145" font-size="11" text-anchor="middle">02</text>
+<text x="233" y="145" font-size="11" text-anchor="middle">03</text>
+<text x="273" y="145" font-size="11" text-anchor="middle">04</text>
+<text x="313" y="145" font-size="11" text-anchor="middle">05</text>
+<text x="353" y="145" font-size="11" text-anchor="middle">06</text>
+<text x="393" y="145" font-size="11" text-anchor="middle">07</text>
+<text x="433" y="145" font-size="11" text-anchor="middle">08</text>
+<text x="473" y="145" font-size="11" text-anchor="middle">09</text>
+<text x="513" y="145" font-size="11" text-anchor="middle">10</text>
+<text x="553" y="145" font-size="11" text-anchor="middle">11</text>
+<text x="593" y="145" font-size="11" text-anchor="middle">12</text>
+<text x="633" y="145" font-size="11" text-anchor="middle">13</text>
+<text x="673" y="145" font-size="11" text-anchor="middle">14</text>
+<text x="713" y="145" font-size="11" text-anchor="middle">15</text>
+<text x="753" y="145" font-size="11" text-anchor="middle">16</text>
+<text x="793" y="145" font-size="11" text-anchor="middle">17</text>
+<text x="833" y="145" font-size="11" text-anchor="middle">18</text>
+<text x="873" y="145" font-size="11" text-anchor="middle">19</text>
+<text x="913" y="145" font-size="11" text-anchor="middle">20</text>
+<text x="953" y="145" font-size="11" text-anchor="middle">21</text>
+<text x="993" y="145" font-size="11" text-anchor="middle">22</text>
+<text x="1033" y="145" font-size="11" text-anchor="middle">23</text>
+<text x="33" y="165" font-size="12" >Mon</text>
+<rect x="94" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="151" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Mon 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 05:00 • 2.3% • 346 scheduled flights • 346 scheduled</title></rect>
+<rect x="334" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 06:00 • 2.1% • 1,602 scheduled flights • 1,602 scheduled</title></rect>
+<rect x="374" y="151" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Mon 07:00 • 1.2% • 1,324 scheduled flights • 1,324 scheduled</title></rect>
+<rect x="414" y="151" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Mon 08:00 • 1.6% • 895 scheduled flights • 895 scheduled</title></rect>
+<rect x="454" y="151" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Mon 09:00 • 1.1% • 1,087 scheduled flights • 1,087 scheduled</title></rect>
+<rect x="494" y="151" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Mon 10:00 • 1.0% • 1,117 scheduled flights • 1,117 scheduled</title></rect>
+<rect x="534" y="151" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Mon 11:00 • 1.5% • 992 scheduled flights • 992 scheduled</title></rect>
+<rect x="574" y="151" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Mon 12:00 • 0.6% • 701 scheduled flights • 701 scheduled</title></rect>
+<rect x="614" y="151" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Mon 13:00 • 1.9% • 978 scheduled flights • 978 scheduled</title></rect>
+<rect x="654" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 14:00 • 3.2% • 1,110 scheduled flights • 1,110 scheduled</title></rect>
+<rect x="694" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 15:00 • 3.8% • 1,095 scheduled flights • 1,095 scheduled</title></rect>
+<rect x="734" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 16:00 • 3.7% • 1,191 scheduled flights • 1,191 scheduled</title></rect>
+<rect x="774" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 17:00 • 3.2% • 939 scheduled flights • 939 scheduled</title></rect>
+<rect x="814" y="151" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Mon 18:00 • 3.3% • 1,126 scheduled flights • 1,126 scheduled</title></rect>
+<rect x="854" y="151" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Mon 19:00 • 5.0% • 1,093 scheduled flights • 1,093 scheduled</title></rect>
+<rect x="894" y="151" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Mon 20:00 • 5.9% • 940 scheduled flights • 940 scheduled</title></rect>
+<rect x="934" y="151" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Mon 21:00 • 7.4% • 934 scheduled flights • 934 scheduled</title></rect>
+<rect x="974" y="151" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Mon 22:00 • 10.0% • 249 scheduled flights • 249 scheduled</title></rect>
+<rect x="1014" y="151" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Mon 23:00 • 20.0% • 5 scheduled flights • 5 scheduled</title></rect>
+<text x="33" y="186" font-size="12" >Tue</text>
+<rect x="94" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="172" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Tue 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 05:00 • 3.3% • 334 scheduled flights • 334 scheduled</title></rect>
+<rect x="334" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 06:00 • 1.4% • 1,559 scheduled flights • 1,559 scheduled</title></rect>
+<rect x="374" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 07:00 • 1.9% • 1,332 scheduled flights • 1,332 scheduled</title></rect>
+<rect x="414" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 08:00 • 2.0% • 891 scheduled flights • 891 scheduled</title></rect>
+<rect x="454" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 09:00 • 1.2% • 1,047 scheduled flights • 1,047 scheduled</title></rect>
+<rect x="494" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 10:00 • 0.8% • 1,086 scheduled flights • 1,086 scheduled</title></rect>
+<rect x="534" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 11:00 • 1.5% • 951 scheduled flights • 951 scheduled</title></rect>
+<rect x="574" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 12:00 • 1.6% • 628 scheduled flights • 628 scheduled</title></rect>
+<rect x="614" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 13:00 • 1.3% • 927 scheduled flights • 927 scheduled</title></rect>
+<rect x="654" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 14:00 • 1.7% • 1,085 scheduled flights • 1,085 scheduled</title></rect>
+<rect x="694" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 15:00 • 2.1% • 1,093 scheduled flights • 1,093 scheduled</title></rect>
+<rect x="734" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 16:00 • 2.4% • 1,149 scheduled flights • 1,149 scheduled</title></rect>
+<rect x="774" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 17:00 • 1.1% • 877 scheduled flights • 877 scheduled</title></rect>
+<rect x="814" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 18:00 • 1.8% • 1,097 scheduled flights • 1,097 scheduled</title></rect>
+<rect x="854" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 19:00 • 2.1% • 1,072 scheduled flights • 1,072 scheduled</title></rect>
+<rect x="894" y="172" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Tue 20:00 • 1.8% • 898 scheduled flights • 898 scheduled</title></rect>
+<rect x="934" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 21:00 • 3.0% • 901 scheduled flights • 901 scheduled</title></rect>
+<rect x="974" y="172" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Tue 22:00 • 3.8% • 208 scheduled flights • 208 scheduled</title></rect>
+<rect x="1014" y="172" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Tue 23:00 • 0.0% • 6 scheduled flights • 6 scheduled</title></rect>
+<text x="33" y="207" font-size="12" >Wed</text>
+<rect x="94" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="193" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Wed 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 05:00 • 1.2% • 341 scheduled flights • 341 scheduled</title></rect>
+<rect x="334" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 06:00 • 1.3% • 1,562 scheduled flights • 1,562 scheduled</title></rect>
+<rect x="374" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 07:00 • 0.4% • 1,350 scheduled flights • 1,350 scheduled</title></rect>
+<rect x="414" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 08:00 • 0.4% • 924 scheduled flights • 924 scheduled</title></rect>
+<rect x="454" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 09:00 • 0.8% • 1,060 scheduled flights • 1,060 scheduled</title></rect>
+<rect x="494" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 10:00 • 0.6% • 1,071 scheduled flights • 1,071 scheduled</title></rect>
+<rect x="534" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 11:00 • 1.3% • 953 scheduled flights • 953 scheduled</title></rect>
+<rect x="574" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 12:00 • 0.8% • 657 scheduled flights • 657 scheduled</title></rect>
+<rect x="614" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 13:00 • 0.9% • 925 scheduled flights • 925 scheduled</title></rect>
+<rect x="654" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 14:00 • 0.9% • 1,098 scheduled flights • 1,098 scheduled</title></rect>
+<rect x="694" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 15:00 • 1.2% • 1,112 scheduled flights • 1,112 scheduled</title></rect>
+<rect x="734" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 16:00 • 1.8% • 1,158 scheduled flights • 1,158 scheduled</title></rect>
+<rect x="774" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 17:00 • 1.7% • 882 scheduled flights • 882 scheduled</title></rect>
+<rect x="814" y="193" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Wed 18:00 • 1.9% • 1,092 scheduled flights • 1,092 scheduled</title></rect>
+<rect x="854" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 19:00 • 2.3% • 1,103 scheduled flights • 1,103 scheduled</title></rect>
+<rect x="894" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 20:00 • 2.3% • 909 scheduled flights • 909 scheduled</title></rect>
+<rect x="934" y="193" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Wed 21:00 • 3.5% • 907 scheduled flights • 907 scheduled</title></rect>
+<rect x="974" y="193" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Wed 22:00 • 4.6% • 219 scheduled flights • 219 scheduled</title></rect>
+<rect x="1014" y="193" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Wed 23:00 • 0.0% • 9 scheduled flights • 9 scheduled</title></rect>
+<text x="33" y="228" font-size="12" >Thu</text>
+<rect x="94" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="214" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Thu 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="214" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Thu 05:00 • 1.4% • 352 scheduled flights • 352 scheduled</title></rect>
+<rect x="334" y="214" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Thu 06:00 • 0.9% • 1,598 scheduled flights • 1,598 scheduled</title></rect>
+<rect x="374" y="214" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Thu 07:00 • 0.9% • 1,327 scheduled flights • 1,327 scheduled</title></rect>
+<rect x="414" y="214" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Thu 08:00 • 1.2% • 889 scheduled flights • 889 scheduled</title></rect>
+<rect x="454" y="214" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Thu 09:00 • 1.0% • 1,069 scheduled flights • 1,069 scheduled</title></rect>
+<rect x="494" y="214" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Thu 10:00 • 0.5% • 1,133 scheduled flights • 1,133 scheduled</title></rect>
+<rect x="534" y="214" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Thu 11:00 • 1.9% • 997 scheduled flights • 997 scheduled</title></rect>
+<rect x="574" y="214" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Thu 12:00 • 0.6% • 688 scheduled flights • 688 scheduled</title></rect>
+<rect x="614" y="214" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Thu 13:00 • 1.9% • 977 scheduled flights • 977 scheduled</title></rect>
+<rect x="654" y="214" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Thu 14:00 • 3.5% • 1,091 scheduled flights • 1,091 scheduled</title></rect>
+<rect x="694" y="214" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Thu 15:00 • 3.6% • 1,082 scheduled flights • 1,082 scheduled</title></rect>
+<rect x="734" y="214" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Thu 16:00 • 5.1% • 1,175 scheduled flights • 1,175 scheduled</title></rect>
+<rect x="774" y="214" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Thu 17:00 • 3.6% • 907 scheduled flights • 907 scheduled</title></rect>
+<rect x="814" y="214" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Thu 18:00 • 5.6% • 1,103 scheduled flights • 1,103 scheduled</title></rect>
+<rect x="854" y="214" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Thu 19:00 • 3.8% • 1,081 scheduled flights • 1,081 scheduled</title></rect>
+<rect x="894" y="214" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Thu 20:00 • 4.5% • 897 scheduled flights • 897 scheduled</title></rect>
+<rect x="934" y="214" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Thu 21:00 • 6.6% • 905 scheduled flights • 905 scheduled</title></rect>
+<rect x="974" y="214" width="38" height="19" rx="2" fill="#1a5362" stroke="none"><title>EWR Thu 22:00 • 10.1% • 237 scheduled flights • 237 scheduled</title></rect>
+<rect x="1014" y="214" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Thu 23:00 • 7.7% • 13 scheduled flights • 13 scheduled</title></rect>
+<text x="33" y="249" font-size="12" >Fri</text>
+<rect x="94" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="235" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Fri 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 05:00 • 1.4% • 345 scheduled flights • 345 scheduled</title></rect>
+<rect x="334" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 06:00 • 1.6% • 1,607 scheduled flights • 1,607 scheduled</title></rect>
+<rect x="374" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 07:00 • 1.5% • 1,313 scheduled flights • 1,313 scheduled</title></rect>
+<rect x="414" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 08:00 • 0.6% • 902 scheduled flights • 902 scheduled</title></rect>
+<rect x="454" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 09:00 • 1.7% • 1,086 scheduled flights • 1,086 scheduled</title></rect>
+<rect x="494" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 10:00 • 1.3% • 1,121 scheduled flights • 1,121 scheduled</title></rect>
+<rect x="534" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 11:00 • 0.7% • 973 scheduled flights • 973 scheduled</title></rect>
+<rect x="574" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 12:00 • 1.7% • 702 scheduled flights • 702 scheduled</title></rect>
+<rect x="614" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 13:00 • 1.8% • 990 scheduled flights • 990 scheduled</title></rect>
+<rect x="654" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 14:00 • 1.5% • 1,071 scheduled flights • 1,071 scheduled</title></rect>
+<rect x="694" y="235" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Fri 15:00 • 1.8% • 1,118 scheduled flights • 1,118 scheduled</title></rect>
+<rect x="734" y="235" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Fri 16:00 • 2.5% • 1,182 scheduled flights • 1,182 scheduled</title></rect>
+<rect x="774" y="235" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Fri 17:00 • 3.7% • 920 scheduled flights • 920 scheduled</title></rect>
+<rect x="814" y="235" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Fri 18:00 • 2.7% • 1,124 scheduled flights • 1,124 scheduled</title></rect>
+<rect x="854" y="235" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Fri 19:00 • 3.4% • 1,068 scheduled flights • 1,068 scheduled</title></rect>
+<rect x="894" y="235" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Fri 20:00 • 3.3% • 904 scheduled flights • 904 scheduled</title></rect>
+<rect x="934" y="235" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Fri 21:00 • 3.1% • 921 scheduled flights • 921 scheduled</title></rect>
+<rect x="974" y="235" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Fri 22:00 • 6.7% • 238 scheduled flights • 238 scheduled</title></rect>
+<rect x="1014" y="235" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Fri 23:00 • 0.0% • 6 scheduled flights • 6 scheduled</title></rect>
+<text x="33" y="270" font-size="12" >Sat</text>
+<rect x="94" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="256" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sat 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="256" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sat 05:00 • 2.4% • 380 scheduled flights • 380 scheduled</title></rect>
+<rect x="334" y="256" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sat 06:00 • 2.0% • 1,468 scheduled flights • 1,468 scheduled</title></rect>
+<rect x="374" y="256" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sat 07:00 • 1.8% • 1,191 scheduled flights • 1,191 scheduled</title></rect>
+<rect x="414" y="256" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sat 08:00 • 1.9% • 587 scheduled flights • 587 scheduled</title></rect>
+<rect x="454" y="256" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sat 09:00 • 1.8% • 893 scheduled flights • 893 scheduled</title></rect>
+<rect x="494" y="256" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sat 10:00 • 0.6% • 1,060 scheduled flights • 1,060 scheduled</title></rect>
+<rect x="534" y="256" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sat 11:00 • 1.0% • 957 scheduled flights • 957 scheduled</title></rect>
+<rect x="574" y="256" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sat 12:00 • 0.8% • 601 scheduled flights • 601 scheduled</title></rect>
+<rect x="614" y="256" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sat 13:00 • 1.9% • 806 scheduled flights • 806 scheduled</title></rect>
+<rect x="654" y="256" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sat 14:00 • 1.9% • 935 scheduled flights • 935 scheduled</title></rect>
+<rect x="694" y="256" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sat 15:00 • 2.3% • 882 scheduled flights • 882 scheduled</title></rect>
+<rect x="734" y="256" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sat 16:00 • 4.2% • 1,083 scheduled flights • 1,083 scheduled</title></rect>
+<rect x="774" y="256" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sat 17:00 • 2.6% • 805 scheduled flights • 805 scheduled</title></rect>
+<rect x="814" y="256" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sat 18:00 • 3.1% • 989 scheduled flights • 989 scheduled</title></rect>
+<rect x="854" y="256" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sat 19:00 • 3.2% • 900 scheduled flights • 900 scheduled</title></rect>
+<rect x="894" y="256" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sat 20:00 • 4.4% • 821 scheduled flights • 821 scheduled</title></rect>
+<rect x="934" y="256" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sat 21:00 • 5.0% • 858 scheduled flights • 858 scheduled</title></rect>
+<rect x="974" y="256" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sat 22:00 • 6.3% • 255 scheduled flights • 255 scheduled</title></rect>
+<rect x="1014" y="256" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Sat 23:00 • 11.1% • 9 scheduled flights • 9 scheduled</title></rect>
+<text x="33" y="291" font-size="12" >Sun</text>
+<rect x="94" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="277" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>EWR Sun 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="277" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sun 05:00 • 2.5% • 365 scheduled flights • 365 scheduled</title></rect>
+<rect x="334" y="277" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sun 06:00 • 1.7% • 1,555 scheduled flights • 1,555 scheduled</title></rect>
+<rect x="374" y="277" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sun 07:00 • 1.1% • 1,308 scheduled flights • 1,308 scheduled</title></rect>
+<rect x="414" y="277" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sun 08:00 • 1.9% • 858 scheduled flights • 858 scheduled</title></rect>
+<rect x="454" y="277" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sun 09:00 • 1.2% • 1,069 scheduled flights • 1,069 scheduled</title></rect>
+<rect x="494" y="277" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>EWR Sun 10:00 • 1.5% • 1,124 scheduled flights • 1,124 scheduled</title></rect>
+<rect x="534" y="277" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sun 11:00 • 2.3% • 977 scheduled flights • 977 scheduled</title></rect>
+<rect x="574" y="277" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sun 12:00 • 2.5% • 693 scheduled flights • 693 scheduled</title></rect>
+<rect x="614" y="277" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>EWR Sun 13:00 • 2.8% • 971 scheduled flights • 971 scheduled</title></rect>
+<rect x="654" y="277" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sun 14:00 • 4.2% • 1,056 scheduled flights • 1,056 scheduled</title></rect>
+<rect x="694" y="277" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sun 15:00 • 5.5% • 1,073 scheduled flights • 1,073 scheduled</title></rect>
+<rect x="734" y="277" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sun 16:00 • 6.0% • 1,174 scheduled flights • 1,174 scheduled</title></rect>
+<rect x="774" y="277" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sun 17:00 • 6.2% • 940 scheduled flights • 940 scheduled</title></rect>
+<rect x="814" y="277" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>EWR Sun 18:00 • 7.3% • 1,120 scheduled flights • 1,120 scheduled</title></rect>
+<rect x="854" y="277" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sun 19:00 • 5.9% • 1,082 scheduled flights • 1,082 scheduled</title></rect>
+<rect x="894" y="277" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>EWR Sun 20:00 • 6.0% • 906 scheduled flights • 906 scheduled</title></rect>
+<rect x="934" y="277" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sun 21:00 • 9.0% • 930 scheduled flights • 930 scheduled</title></rect>
+<rect x="974" y="277" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>EWR Sun 22:00 • 9.5% • 273 scheduled flights • 273 scheduled</title></rect>
+<rect x="1014" y="277" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>EWR Sun 23:00 • 13.0% • 23 scheduled flights • 23 scheduled</title></rect>
+<text x="28" y="335" font-size="19" font-weight="700">JFK</text>
+<text x="113" y="354" font-size="11" text-anchor="middle">00</text>
+<text x="153" y="354" font-size="11" text-anchor="middle">01</text>
+<text x="193" y="354" font-size="11" text-anchor="middle">02</text>
+<text x="233" y="354" font-size="11" text-anchor="middle">03</text>
+<text x="273" y="354" font-size="11" text-anchor="middle">04</text>
+<text x="313" y="354" font-size="11" text-anchor="middle">05</text>
+<text x="353" y="354" font-size="11" text-anchor="middle">06</text>
+<text x="393" y="354" font-size="11" text-anchor="middle">07</text>
+<text x="433" y="354" font-size="11" text-anchor="middle">08</text>
+<text x="473" y="354" font-size="11" text-anchor="middle">09</text>
+<text x="513" y="354" font-size="11" text-anchor="middle">10</text>
+<text x="553" y="354" font-size="11" text-anchor="middle">11</text>
+<text x="593" y="354" font-size="11" text-anchor="middle">12</text>
+<text x="633" y="354" font-size="11" text-anchor="middle">13</text>
+<text x="673" y="354" font-size="11" text-anchor="middle">14</text>
+<text x="713" y="354" font-size="11" text-anchor="middle">15</text>
+<text x="753" y="354" font-size="11" text-anchor="middle">16</text>
+<text x="793" y="354" font-size="11" text-anchor="middle">17</text>
+<text x="833" y="354" font-size="11" text-anchor="middle">18</text>
+<text x="873" y="354" font-size="11" text-anchor="middle">19</text>
+<text x="913" y="354" font-size="11" text-anchor="middle">20</text>
+<text x="953" y="354" font-size="11" text-anchor="middle">21</text>
+<text x="993" y="354" font-size="11" text-anchor="middle">22</text>
+<text x="1033" y="354" font-size="11" text-anchor="middle">23</text>
+<text x="33" y="374" font-size="12" >Mon</text>
+<rect x="94" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="360" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Mon 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="360" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Mon 05:00 • 3.6% • 110 scheduled flights • 110 scheduled</title></rect>
+<rect x="334" y="360" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Mon 06:00 • 1.1% • 1,027 scheduled flights • 1,027 scheduled</title></rect>
+<rect x="374" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 07:00 • 2.1% • 1,290 scheduled flights • 1,290 scheduled</title></rect>
+<rect x="414" y="360" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Mon 08:00 • 1.6% • 1,341 scheduled flights • 1,341 scheduled</title></rect>
+<rect x="454" y="360" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Mon 09:00 • 1.2% • 1,047 scheduled flights • 1,047 scheduled</title></rect>
+<rect x="494" y="360" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Mon 10:00 • 0.9% • 452 scheduled flights • 452 scheduled</title></rect>
+<rect x="534" y="360" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Mon 11:00 • 0.9% • 1,127 scheduled flights • 1,127 scheduled</title></rect>
+<rect x="574" y="360" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Mon 12:00 • 0.9% • 663 scheduled flights • 663 scheduled</title></rect>
+<rect x="614" y="360" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Mon 13:00 • 0.8% • 735 scheduled flights • 735 scheduled</title></rect>
+<rect x="654" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 14:00 • 2.7% • 774 scheduled flights • 774 scheduled</title></rect>
+<rect x="694" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 15:00 • 2.7% • 1,085 scheduled flights • 1,085 scheduled</title></rect>
+<rect x="734" y="360" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Mon 16:00 • 1.6% • 917 scheduled flights • 917 scheduled</title></rect>
+<rect x="774" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 17:00 • 2.5% • 1,048 scheduled flights • 1,048 scheduled</title></rect>
+<rect x="814" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 18:00 • 2.2% • 779 scheduled flights • 779 scheduled</title></rect>
+<rect x="854" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 19:00 • 3.1% • 949 scheduled flights • 949 scheduled</title></rect>
+<rect x="894" y="360" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Mon 20:00 • 5.1% • 828 scheduled flights • 828 scheduled</title></rect>
+<rect x="934" y="360" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Mon 21:00 • 3.5% • 808 scheduled flights • 808 scheduled</title></rect>
+<rect x="974" y="360" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Mon 22:00 • 4.8% • 330 scheduled flights • 330 scheduled</title></rect>
+<rect x="1014" y="360" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Mon 23:00 • 0.0% • 2 scheduled flights • 2 scheduled</title></rect>
+<text x="33" y="395" font-size="12" >Tue</text>
+<rect x="94" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="381" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Tue 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="381" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Tue 05:00 • 0.0% • 101 scheduled flights • 101 scheduled</title></rect>
+<rect x="334" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 06:00 • 0.8% • 999 scheduled flights • 999 scheduled</title></rect>
+<rect x="374" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 07:00 • 1.0% • 1,257 scheduled flights • 1,257 scheduled</title></rect>
+<rect x="414" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 08:00 • 0.6% • 1,323 scheduled flights • 1,323 scheduled</title></rect>
+<rect x="454" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 09:00 • 0.7% • 987 scheduled flights • 987 scheduled</title></rect>
+<rect x="494" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 10:00 • 1.6% • 427 scheduled flights • 427 scheduled</title></rect>
+<rect x="534" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 11:00 • 0.4% • 1,160 scheduled flights • 1,160 scheduled</title></rect>
+<rect x="574" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 12:00 • 0.6% • 639 scheduled flights • 639 scheduled</title></rect>
+<rect x="614" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 13:00 • 0.4% • 696 scheduled flights • 696 scheduled</title></rect>
+<rect x="654" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 14:00 • 0.8% • 765 scheduled flights • 765 scheduled</title></rect>
+<rect x="694" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 15:00 • 1.8% • 1,052 scheduled flights • 1,052 scheduled</title></rect>
+<rect x="734" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 16:00 • 1.6% • 896 scheduled flights • 896 scheduled</title></rect>
+<rect x="774" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 17:00 • 1.6% • 1,026 scheduled flights • 1,026 scheduled</title></rect>
+<rect x="814" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 18:00 • 1.4% • 723 scheduled flights • 723 scheduled</title></rect>
+<rect x="854" y="381" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Tue 19:00 • 2.4% • 862 scheduled flights • 862 scheduled</title></rect>
+<rect x="894" y="381" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Tue 20:00 • 2.0% • 759 scheduled flights • 759 scheduled</title></rect>
+<rect x="934" y="381" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Tue 21:00 • 2.8% • 672 scheduled flights • 672 scheduled</title></rect>
+<rect x="974" y="381" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Tue 22:00 • 2.6% • 310 scheduled flights • 310 scheduled</title></rect>
+<rect x="1014" y="381" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Tue 23:00 • 0.0% • 1 scheduled flights • 1 scheduled</title></rect>
+<text x="33" y="416" font-size="12" >Wed</text>
+<rect x="94" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="402" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Wed 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="402" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Wed 05:00 • 1.9% • 106 scheduled flights • 106 scheduled</title></rect>
+<rect x="334" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 06:00 • 0.6% • 1,027 scheduled flights • 1,027 scheduled</title></rect>
+<rect x="374" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 07:00 • 0.7% • 1,271 scheduled flights • 1,271 scheduled</title></rect>
+<rect x="414" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 08:00 • 0.6% • 1,344 scheduled flights • 1,344 scheduled</title></rect>
+<rect x="454" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 09:00 • 0.4% • 978 scheduled flights • 978 scheduled</title></rect>
+<rect x="494" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 10:00 • 1.2% • 429 scheduled flights • 429 scheduled</title></rect>
+<rect x="534" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 11:00 • 0.4% • 1,152 scheduled flights • 1,152 scheduled</title></rect>
+<rect x="574" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 12:00 • 0.5% • 651 scheduled flights • 651 scheduled</title></rect>
+<rect x="614" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 13:00 • 0.1% • 709 scheduled flights • 709 scheduled</title></rect>
+<rect x="654" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 14:00 • 2.2% • 763 scheduled flights • 763 scheduled</title></rect>
+<rect x="694" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 15:00 • 1.3% • 1,068 scheduled flights • 1,068 scheduled</title></rect>
+<rect x="734" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 16:00 • 1.1% • 906 scheduled flights • 906 scheduled</title></rect>
+<rect x="774" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 17:00 • 2.0% • 1,046 scheduled flights • 1,046 scheduled</title></rect>
+<rect x="814" y="402" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Wed 18:00 • 1.2% • 748 scheduled flights • 748 scheduled</title></rect>
+<rect x="854" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 19:00 • 2.3% • 860 scheduled flights • 860 scheduled</title></rect>
+<rect x="894" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 20:00 • 2.3% • 783 scheduled flights • 783 scheduled</title></rect>
+<rect x="934" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 21:00 • 3.5% • 677 scheduled flights • 677 scheduled</title></rect>
+<rect x="974" y="402" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Wed 22:00 • 3.2% • 310 scheduled flights • 310 scheduled</title></rect>
+<rect x="1014" y="402" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Wed 23:00 • 0.0% • 2 scheduled flights • 2 scheduled</title></rect>
+<text x="33" y="437" font-size="12" >Thu</text>
+<rect x="94" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="423" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Thu 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="423" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Thu 05:00 • 0.0% • 109 scheduled flights • 109 scheduled</title></rect>
+<rect x="334" y="423" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Thu 06:00 • 0.8% • 1,017 scheduled flights • 1,017 scheduled</title></rect>
+<rect x="374" y="423" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Thu 07:00 • 0.9% • 1,300 scheduled flights • 1,300 scheduled</title></rect>
+<rect x="414" y="423" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Thu 08:00 • 1.4% • 1,328 scheduled flights • 1,328 scheduled</title></rect>
+<rect x="454" y="423" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Thu 09:00 • 0.6% • 1,025 scheduled flights • 1,025 scheduled</title></rect>
+<rect x="494" y="423" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Thu 10:00 • 0.9% • 445 scheduled flights • 445 scheduled</title></rect>
+<rect x="534" y="423" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Thu 11:00 • 0.2% • 1,132 scheduled flights • 1,132 scheduled</title></rect>
+<rect x="574" y="423" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Thu 12:00 • 1.1% • 656 scheduled flights • 656 scheduled</title></rect>
+<rect x="614" y="423" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Thu 13:00 • 1.1% • 733 scheduled flights • 733 scheduled</title></rect>
+<rect x="654" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 14:00 • 2.8% • 759 scheduled flights • 759 scheduled</title></rect>
+<rect x="694" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 15:00 • 3.0% • 1,083 scheduled flights • 1,083 scheduled</title></rect>
+<rect x="734" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 16:00 • 3.1% • 901 scheduled flights • 901 scheduled</title></rect>
+<rect x="774" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 17:00 • 3.4% • 1,017 scheduled flights • 1,017 scheduled</title></rect>
+<rect x="814" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 18:00 • 3.1% • 770 scheduled flights • 770 scheduled</title></rect>
+<rect x="854" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 19:00 • 3.1% • 931 scheduled flights • 931 scheduled</title></rect>
+<rect x="894" y="423" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Thu 20:00 • 4.1% • 820 scheduled flights • 820 scheduled</title></rect>
+<rect x="934" y="423" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Thu 21:00 • 4.3% • 795 scheduled flights • 795 scheduled</title></rect>
+<rect x="974" y="423" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Thu 22:00 • 2.5% • 318 scheduled flights • 318 scheduled</title></rect>
+<rect x="1014" y="423" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Thu 23:00 • 0.0% • 2 scheduled flights • 2 scheduled</title></rect>
+<text x="33" y="458" font-size="12" >Fri</text>
+<rect x="94" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="444" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Fri 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="444" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Fri 05:00 • 0.0% • 106 scheduled flights • 106 scheduled</title></rect>
+<rect x="334" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 06:00 • 1.4% • 1,008 scheduled flights • 1,008 scheduled</title></rect>
+<rect x="374" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 07:00 • 1.5% • 1,292 scheduled flights • 1,292 scheduled</title></rect>
+<rect x="414" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 08:00 • 1.3% • 1,335 scheduled flights • 1,335 scheduled</title></rect>
+<rect x="454" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 09:00 • 1.0% • 1,017 scheduled flights • 1,017 scheduled</title></rect>
+<rect x="494" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 10:00 • 0.4% • 448 scheduled flights • 448 scheduled</title></rect>
+<rect x="534" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 11:00 • 1.2% • 1,128 scheduled flights • 1,128 scheduled</title></rect>
+<rect x="574" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 12:00 • 1.1% • 652 scheduled flights • 652 scheduled</title></rect>
+<rect x="614" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 13:00 • 1.6% • 736 scheduled flights • 736 scheduled</title></rect>
+<rect x="654" y="444" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Fri 14:00 • 2.1% • 766 scheduled flights • 766 scheduled</title></rect>
+<rect x="694" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 15:00 • 1.1% • 1,086 scheduled flights • 1,086 scheduled</title></rect>
+<rect x="734" y="444" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Fri 16:00 • 1.7% • 908 scheduled flights • 908 scheduled</title></rect>
+<rect x="774" y="444" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Fri 17:00 • 2.8% • 1,047 scheduled flights • 1,047 scheduled</title></rect>
+<rect x="814" y="444" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Fri 18:00 • 2.3% • 775 scheduled flights • 775 scheduled</title></rect>
+<rect x="854" y="444" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Fri 19:00 • 3.6% • 945 scheduled flights • 945 scheduled</title></rect>
+<rect x="894" y="444" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Fri 20:00 • 5.3% • 829 scheduled flights • 829 scheduled</title></rect>
+<rect x="934" y="444" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Fri 21:00 • 4.8% • 813 scheduled flights • 813 scheduled</title></rect>
+<rect x="974" y="444" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Fri 22:00 • 4.7% • 317 scheduled flights • 317 scheduled</title></rect>
+<rect x="1014" y="444" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Fri 23:00 • 0.0% • 1 scheduled flights • 1 scheduled</title></rect>
+<text x="33" y="479" font-size="12" >Sat</text>
+<rect x="94" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="465" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sat 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="465" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Sat 05:00 • 2.8% • 109 scheduled flights • 109 scheduled</title></rect>
+<rect x="334" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 06:00 • 2.7% • 864 scheduled flights • 864 scheduled</title></rect>
+<rect x="374" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 07:00 • 2.7% • 1,206 scheduled flights • 1,206 scheduled</title></rect>
+<rect x="414" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 08:00 • 2.5% • 1,208 scheduled flights • 1,208 scheduled</title></rect>
+<rect x="454" y="465" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sat 09:00 • 0.9% • 908 scheduled flights • 908 scheduled</title></rect>
+<rect x="494" y="465" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sat 10:00 • 1.5% • 458 scheduled flights • 458 scheduled</title></rect>
+<rect x="534" y="465" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sat 11:00 • 0.9% • 1,066 scheduled flights • 1,066 scheduled</title></rect>
+<rect x="574" y="465" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sat 12:00 • 1.9% • 625 scheduled flights • 625 scheduled</title></rect>
+<rect x="614" y="465" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sat 13:00 • 1.8% • 663 scheduled flights • 663 scheduled</title></rect>
+<rect x="654" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 14:00 • 2.5% • 770 scheduled flights • 770 scheduled</title></rect>
+<rect x="694" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 15:00 • 2.3% • 1,004 scheduled flights • 1,004 scheduled</title></rect>
+<rect x="734" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 16:00 • 2.2% • 892 scheduled flights • 892 scheduled</title></rect>
+<rect x="774" y="465" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sat 17:00 • 1.9% • 988 scheduled flights • 988 scheduled</title></rect>
+<rect x="814" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 18:00 • 2.1% • 779 scheduled flights • 779 scheduled</title></rect>
+<rect x="854" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 19:00 • 2.4% • 904 scheduled flights • 904 scheduled</title></rect>
+<rect x="894" y="465" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sat 20:00 • 3.2% • 816 scheduled flights • 816 scheduled</title></rect>
+<rect x="934" y="465" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sat 21:00 • 4.9% • 677 scheduled flights • 677 scheduled</title></rect>
+<rect x="974" y="465" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sat 22:00 • 4.1% • 368 scheduled flights • 368 scheduled</title></rect>
+<rect x="1014" y="465" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Sat 23:00 • 0.0% • 3 scheduled flights • 3 scheduled</title></rect>
+<text x="33" y="500" font-size="12" >Sun</text>
+<rect x="94" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="486" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>JFK Sun 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="486" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Sun 05:00 • 1.9% • 108 scheduled flights • 108 scheduled</title></rect>
+<rect x="334" y="486" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sun 06:00 • 1.6% • 1,024 scheduled flights • 1,024 scheduled</title></rect>
+<rect x="374" y="486" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sun 07:00 • 2.7% • 1,278 scheduled flights • 1,278 scheduled</title></rect>
+<rect x="414" y="486" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sun 08:00 • 1.9% • 1,347 scheduled flights • 1,347 scheduled</title></rect>
+<rect x="454" y="486" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sun 09:00 • 2.0% • 1,019 scheduled flights • 1,019 scheduled</title></rect>
+<rect x="494" y="486" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sun 10:00 • 2.6% • 457 scheduled flights • 457 scheduled</title></rect>
+<rect x="534" y="486" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sun 11:00 • 1.8% • 1,135 scheduled flights • 1,135 scheduled</title></rect>
+<rect x="574" y="486" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>JFK Sun 12:00 • 1.5% • 650 scheduled flights • 650 scheduled</title></rect>
+<rect x="614" y="486" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sun 13:00 • 2.8% • 744 scheduled flights • 744 scheduled</title></rect>
+<rect x="654" y="486" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sun 14:00 • 3.0% • 775 scheduled flights • 775 scheduled</title></rect>
+<rect x="694" y="486" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sun 15:00 • 4.0% • 1,088 scheduled flights • 1,088 scheduled</title></rect>
+<rect x="734" y="486" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sun 16:00 • 3.4% • 893 scheduled flights • 893 scheduled</title></rect>
+<rect x="774" y="486" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sun 17:00 • 3.0% • 1,026 scheduled flights • 1,026 scheduled</title></rect>
+<rect x="814" y="486" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>JFK Sun 18:00 • 3.4% • 797 scheduled flights • 797 scheduled</title></rect>
+<rect x="854" y="486" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sun 19:00 • 5.0% • 940 scheduled flights • 940 scheduled</title></rect>
+<rect x="894" y="486" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sun 20:00 • 5.0% • 884 scheduled flights • 884 scheduled</title></rect>
+<rect x="934" y="486" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sun 21:00 • 4.9% • 814 scheduled flights • 814 scheduled</title></rect>
+<rect x="974" y="486" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>JFK Sun 22:00 • 5.5% • 325 scheduled flights • 325 scheduled</title></rect>
+<rect x="1014" y="486" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>JFK Sun 23:00 • 0.0% • 1 scheduled flights • 1 scheduled</title></rect>
+<text x="28" y="544" font-size="19" font-weight="700">LGA</text>
+<text x="113" y="563" font-size="11" text-anchor="middle">00</text>
+<text x="153" y="563" font-size="11" text-anchor="middle">01</text>
+<text x="193" y="563" font-size="11" text-anchor="middle">02</text>
+<text x="233" y="563" font-size="11" text-anchor="middle">03</text>
+<text x="273" y="563" font-size="11" text-anchor="middle">04</text>
+<text x="313" y="563" font-size="11" text-anchor="middle">05</text>
+<text x="353" y="563" font-size="11" text-anchor="middle">06</text>
+<text x="393" y="563" font-size="11" text-anchor="middle">07</text>
+<text x="433" y="563" font-size="11" text-anchor="middle">08</text>
+<text x="473" y="563" font-size="11" text-anchor="middle">09</text>
+<text x="513" y="563" font-size="11" text-anchor="middle">10</text>
+<text x="553" y="563" font-size="11" text-anchor="middle">11</text>
+<text x="593" y="563" font-size="11" text-anchor="middle">12</text>
+<text x="633" y="563" font-size="11" text-anchor="middle">13</text>
+<text x="673" y="563" font-size="11" text-anchor="middle">14</text>
+<text x="713" y="563" font-size="11" text-anchor="middle">15</text>
+<text x="753" y="563" font-size="11" text-anchor="middle">16</text>
+<text x="793" y="563" font-size="11" text-anchor="middle">17</text>
+<text x="833" y="563" font-size="11" text-anchor="middle">18</text>
+<text x="873" y="563" font-size="11" text-anchor="middle">19</text>
+<text x="913" y="563" font-size="11" text-anchor="middle">20</text>
+<text x="953" y="563" font-size="11" text-anchor="middle">21</text>
+<text x="993" y="563" font-size="11" text-anchor="middle">22</text>
+<text x="1033" y="563" font-size="11" text-anchor="middle">23</text>
+<text x="33" y="583" font-size="12" >Mon</text>
+<rect x="94" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="569" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Mon 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="569" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Mon 05:00 • 3.6% • 111 scheduled flights • 111 scheduled</title></rect>
+<rect x="334" y="569" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Mon 06:00 • 4.3% • 1,660 scheduled flights • 1,660 scheduled</title></rect>
+<rect x="374" y="569" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Mon 07:00 • 2.8% • 1,562 scheduled flights • 1,562 scheduled</title></rect>
+<rect x="414" y="569" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Mon 08:00 • 2.2% • 1,263 scheduled flights • 1,263 scheduled</title></rect>
+<rect x="454" y="569" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Mon 09:00 • 1.9% • 1,386 scheduled flights • 1,386 scheduled</title></rect>
+<rect x="494" y="569" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Mon 10:00 • 0.8% • 1,159 scheduled flights • 1,159 scheduled</title></rect>
+<rect x="534" y="569" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Mon 11:00 • 0.8% • 1,358 scheduled flights • 1,358 scheduled</title></rect>
+<rect x="574" y="569" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Mon 12:00 • 1.2% • 1,176 scheduled flights • 1,176 scheduled</title></rect>
+<rect x="614" y="569" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Mon 13:00 • 1.8% • 1,181 scheduled flights • 1,181 scheduled</title></rect>
+<rect x="654" y="569" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Mon 14:00 • 2.9% • 1,331 scheduled flights • 1,331 scheduled</title></rect>
+<rect x="694" y="569" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Mon 15:00 • 2.6% • 1,593 scheduled flights • 1,593 scheduled</title></rect>
+<rect x="734" y="569" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Mon 16:00 • 4.5% • 1,063 scheduled flights • 1,063 scheduled</title></rect>
+<rect x="774" y="569" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Mon 17:00 • 5.1% • 1,300 scheduled flights • 1,300 scheduled</title></rect>
+<rect x="814" y="569" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Mon 18:00 • 5.5% • 1,442 scheduled flights • 1,442 scheduled</title></rect>
+<rect x="854" y="569" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Mon 19:00 • 6.4% • 1,268 scheduled flights • 1,268 scheduled</title></rect>
+<rect x="894" y="569" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Mon 20:00 • 7.7% • 1,160 scheduled flights • 1,160 scheduled</title></rect>
+<rect x="934" y="569" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Mon 21:00 • 9.2% • 758 scheduled flights • 758 scheduled</title></rect>
+<rect x="974" y="569" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Mon 22:00 • 8.4% • 107 scheduled flights • 107 scheduled</title></rect>
+<rect x="1014" y="569" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Mon 23:00 • 0.0% • 2 scheduled flights • 2 scheduled</title></rect>
+<text x="33" y="604" font-size="12" >Tue</text>
+<rect x="94" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="590" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Tue 05:00 • 0.9% • 109 scheduled flights • 109 scheduled</title></rect>
+<rect x="334" y="590" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Tue 06:00 • 3.0% • 1,664 scheduled flights • 1,664 scheduled</title></rect>
+<rect x="374" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 07:00 • 1.7% • 1,555 scheduled flights • 1,555 scheduled</title></rect>
+<rect x="414" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 08:00 • 1.5% • 1,261 scheduled flights • 1,261 scheduled</title></rect>
+<rect x="454" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 09:00 • 1.7% • 1,382 scheduled flights • 1,382 scheduled</title></rect>
+<rect x="494" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 10:00 • 1.0% • 1,166 scheduled flights • 1,166 scheduled</title></rect>
+<rect x="534" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 11:00 • 0.5% • 1,359 scheduled flights • 1,359 scheduled</title></rect>
+<rect x="574" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 12:00 • 0.7% • 1,177 scheduled flights • 1,177 scheduled</title></rect>
+<rect x="614" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 13:00 • 0.9% • 1,170 scheduled flights • 1,170 scheduled</title></rect>
+<rect x="654" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 14:00 • 1.4% • 1,324 scheduled flights • 1,324 scheduled</title></rect>
+<rect x="694" y="590" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Tue 15:00 • 1.8% • 1,582 scheduled flights • 1,582 scheduled</title></rect>
+<rect x="734" y="590" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Tue 16:00 • 2.2% • 1,056 scheduled flights • 1,056 scheduled</title></rect>
+<rect x="774" y="590" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Tue 17:00 • 2.2% • 1,301 scheduled flights • 1,301 scheduled</title></rect>
+<rect x="814" y="590" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Tue 18:00 • 3.1% • 1,442 scheduled flights • 1,442 scheduled</title></rect>
+<rect x="854" y="590" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Tue 19:00 • 3.6% • 1,238 scheduled flights • 1,238 scheduled</title></rect>
+<rect x="894" y="590" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Tue 20:00 • 5.2% • 1,140 scheduled flights • 1,140 scheduled</title></rect>
+<rect x="934" y="590" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Tue 21:00 • 5.6% • 745 scheduled flights • 745 scheduled</title></rect>
+<rect x="974" y="590" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Tue 22:00 • 0.0% • 100 scheduled flights • 100 scheduled</title></rect>
+<rect x="1014" y="590" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Tue 23:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<text x="33" y="625" font-size="12" >Wed</text>
+<rect x="94" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="611" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Wed 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="611" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Wed 05:00 • 0.0% • 109 scheduled flights • 109 scheduled</title></rect>
+<rect x="334" y="611" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Wed 06:00 • 1.4% • 1,670 scheduled flights • 1,670 scheduled</title></rect>
+<rect x="374" y="611" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Wed 07:00 • 1.1% • 1,581 scheduled flights • 1,581 scheduled</title></rect>
+<rect x="414" y="611" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Wed 08:00 • 0.8% • 1,278 scheduled flights • 1,278 scheduled</title></rect>
+<rect x="454" y="611" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Wed 09:00 • 1.2% • 1,382 scheduled flights • 1,382 scheduled</title></rect>
+<rect x="494" y="611" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Wed 10:00 • 0.5% • 1,166 scheduled flights • 1,166 scheduled</title></rect>
+<rect x="534" y="611" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Wed 11:00 • 0.7% • 1,377 scheduled flights • 1,377 scheduled</title></rect>
+<rect x="574" y="611" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Wed 12:00 • 0.8% • 1,185 scheduled flights • 1,185 scheduled</title></rect>
+<rect x="614" y="611" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Wed 13:00 • 1.2% • 1,178 scheduled flights • 1,178 scheduled</title></rect>
+<rect x="654" y="611" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Wed 14:00 • 2.0% • 1,321 scheduled flights • 1,321 scheduled</title></rect>
+<rect x="694" y="611" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Wed 15:00 • 2.4% • 1,596 scheduled flights • 1,596 scheduled</title></rect>
+<rect x="734" y="611" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Wed 16:00 • 2.7% • 1,058 scheduled flights • 1,058 scheduled</title></rect>
+<rect x="774" y="611" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Wed 17:00 • 4.6% • 1,295 scheduled flights • 1,295 scheduled</title></rect>
+<rect x="814" y="611" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Wed 18:00 • 4.1% • 1,427 scheduled flights • 1,427 scheduled</title></rect>
+<rect x="854" y="611" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Wed 19:00 • 5.8% • 1,215 scheduled flights • 1,215 scheduled</title></rect>
+<rect x="894" y="611" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Wed 20:00 • 6.2% • 1,132 scheduled flights • 1,132 scheduled</title></rect>
+<rect x="934" y="611" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Wed 21:00 • 7.0% • 740 scheduled flights • 740 scheduled</title></rect>
+<rect x="974" y="611" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Wed 22:00 • 4.6% • 109 scheduled flights • 109 scheduled</title></rect>
+<rect x="1014" y="611" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Wed 23:00 • 0.0% • 1 scheduled flights • 1 scheduled</title></rect>
+<text x="33" y="646" font-size="12" >Thu</text>
+<rect x="94" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="632" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Thu 05:00 • 2.8% • 107 scheduled flights • 107 scheduled</title></rect>
+<rect x="334" y="632" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Thu 06:00 • 2.0% • 1,646 scheduled flights • 1,646 scheduled</title></rect>
+<rect x="374" y="632" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Thu 07:00 • 1.4% • 1,546 scheduled flights • 1,546 scheduled</title></rect>
+<rect x="414" y="632" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Thu 08:00 • 1.8% • 1,241 scheduled flights • 1,241 scheduled</title></rect>
+<rect x="454" y="632" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Thu 09:00 • 0.7% • 1,373 scheduled flights • 1,373 scheduled</title></rect>
+<rect x="494" y="632" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Thu 10:00 • 1.2% • 1,156 scheduled flights • 1,156 scheduled</title></rect>
+<rect x="534" y="632" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Thu 11:00 • 1.3% • 1,355 scheduled flights • 1,355 scheduled</title></rect>
+<rect x="574" y="632" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Thu 12:00 • 2.0% • 1,158 scheduled flights • 1,158 scheduled</title></rect>
+<rect x="614" y="632" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Thu 13:00 • 2.6% • 1,165 scheduled flights • 1,165 scheduled</title></rect>
+<rect x="654" y="632" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Thu 14:00 • 3.8% • 1,293 scheduled flights • 1,293 scheduled</title></rect>
+<rect x="694" y="632" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Thu 15:00 • 4.1% • 1,552 scheduled flights • 1,552 scheduled</title></rect>
+<rect x="734" y="632" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Thu 16:00 • 4.7% • 1,035 scheduled flights • 1,035 scheduled</title></rect>
+<rect x="774" y="632" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Thu 17:00 • 5.5% • 1,270 scheduled flights • 1,270 scheduled</title></rect>
+<rect x="814" y="632" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Thu 18:00 • 7.0% • 1,405 scheduled flights • 1,405 scheduled</title></rect>
+<rect x="854" y="632" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Thu 19:00 • 8.3% • 1,224 scheduled flights • 1,224 scheduled</title></rect>
+<rect x="894" y="632" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Thu 20:00 • 8.6% • 1,121 scheduled flights • 1,121 scheduled</title></rect>
+<rect x="934" y="632" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Thu 21:00 • 9.3% • 739 scheduled flights • 739 scheduled</title></rect>
+<rect x="974" y="632" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Thu 22:00 • 2.8% • 107 scheduled flights • 107 scheduled</title></rect>
+<rect x="1014" y="632" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Thu 23:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<text x="33" y="667" font-size="12" >Fri</text>
+<rect x="94" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="653" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Fri 05:00 • 3.7% • 108 scheduled flights • 108 scheduled</title></rect>
+<rect x="334" y="653" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Fri 06:00 • 2.1% • 1,636 scheduled flights • 1,636 scheduled</title></rect>
+<rect x="374" y="653" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Fri 07:00 • 2.3% • 1,552 scheduled flights • 1,552 scheduled</title></rect>
+<rect x="414" y="653" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Fri 08:00 • 1.7% • 1,243 scheduled flights • 1,243 scheduled</title></rect>
+<rect x="454" y="653" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Fri 09:00 • 1.2% • 1,370 scheduled flights • 1,370 scheduled</title></rect>
+<rect x="494" y="653" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Fri 10:00 • 1.0% • 1,150 scheduled flights • 1,150 scheduled</title></rect>
+<rect x="534" y="653" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Fri 11:00 • 1.8% • 1,361 scheduled flights • 1,361 scheduled</title></rect>
+<rect x="574" y="653" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Fri 12:00 • 1.5% • 1,161 scheduled flights • 1,161 scheduled</title></rect>
+<rect x="614" y="653" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Fri 13:00 • 2.2% • 1,181 scheduled flights • 1,181 scheduled</title></rect>
+<rect x="654" y="653" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Fri 14:00 • 2.9% • 1,314 scheduled flights • 1,314 scheduled</title></rect>
+<rect x="694" y="653" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Fri 15:00 • 2.5% • 1,577 scheduled flights • 1,577 scheduled</title></rect>
+<rect x="734" y="653" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Fri 16:00 • 3.5% • 1,051 scheduled flights • 1,051 scheduled</title></rect>
+<rect x="774" y="653" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Fri 17:00 • 4.3% • 1,291 scheduled flights • 1,291 scheduled</title></rect>
+<rect x="814" y="653" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Fri 18:00 • 4.4% • 1,425 scheduled flights • 1,425 scheduled</title></rect>
+<rect x="854" y="653" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Fri 19:00 • 5.8% • 1,252 scheduled flights • 1,252 scheduled</title></rect>
+<rect x="894" y="653" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Fri 20:00 • 6.8% • 1,125 scheduled flights • 1,125 scheduled</title></rect>
+<rect x="934" y="653" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Fri 21:00 • 6.8% • 746 scheduled flights • 746 scheduled</title></rect>
+<rect x="974" y="653" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Fri 22:00 • 3.7% • 109 scheduled flights • 109 scheduled</title></rect>
+<rect x="1014" y="653" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Fri 23:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<text x="33" y="688" font-size="12" >Sat</text>
+<rect x="94" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="674" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sat 05:00 • 1.4% • 71 scheduled flights • 71 scheduled</title></rect>
+<rect x="334" y="674" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sat 06:00 • 3.1% • 924 scheduled flights • 924 scheduled</title></rect>
+<rect x="374" y="674" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sat 07:00 • 4.3% • 1,349 scheduled flights • 1,349 scheduled</title></rect>
+<rect x="414" y="674" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sat 08:00 • 2.7% • 787 scheduled flights • 787 scheduled</title></rect>
+<rect x="454" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 09:00 • 1.3% • 1,066 scheduled flights • 1,066 scheduled</title></rect>
+<rect x="494" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 10:00 • 1.1% • 939 scheduled flights • 939 scheduled</title></rect>
+<rect x="534" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 11:00 • 0.6% • 1,085 scheduled flights • 1,085 scheduled</title></rect>
+<rect x="574" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 12:00 • 1.0% • 803 scheduled flights • 803 scheduled</title></rect>
+<rect x="614" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 13:00 • 1.8% • 789 scheduled flights • 789 scheduled</title></rect>
+<rect x="654" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 14:00 • 1.3% • 865 scheduled flights • 865 scheduled</title></rect>
+<rect x="694" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 15:00 • 1.2% • 1,098 scheduled flights • 1,098 scheduled</title></rect>
+<rect x="734" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 16:00 • 1.7% • 770 scheduled flights • 770 scheduled</title></rect>
+<rect x="774" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 17:00 • 1.3% • 950 scheduled flights • 950 scheduled</title></rect>
+<rect x="814" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 18:00 • 1.0% • 579 scheduled flights • 579 scheduled</title></rect>
+<rect x="854" y="674" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sat 19:00 • 1.8% • 381 scheduled flights • 381 scheduled</title></rect>
+<rect x="894" y="674" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sat 20:00 • 2.6% • 229 scheduled flights • 229 scheduled</title></rect>
+<rect x="934" y="674" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sat 21:00 • 2.6% • 114 scheduled flights • 114 scheduled</title></rect>
+<rect x="974" y="674" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sat 22:00 • 2.2% • 92 scheduled flights • 92 scheduled</title></rect>
+<rect x="1014" y="674" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sat 23:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<text x="33" y="709" font-size="12" >Sun</text>
+<rect x="94" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 00:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="134" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 01:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="174" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 02:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="214" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 03:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="254" y="695" width="38" height="19" rx="2" fill="#fbfcfd" stroke="#dce5eb"><title>LGA Sun 04:00 • no rate • 0 scheduled flights • 0 scheduled</title></rect>
+<rect x="294" y="695" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sun 05:00 • 2.3% • 86 scheduled flights • 86 scheduled</title></rect>
+<rect x="334" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 06:00 • 2.6% • 1,118 scheduled flights • 1,118 scheduled</title></rect>
+<rect x="374" y="695" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sun 07:00 • 1.7% • 1,314 scheduled flights • 1,314 scheduled</title></rect>
+<rect x="414" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 08:00 • 2.5% • 947 scheduled flights • 947 scheduled</title></rect>
+<rect x="454" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 09:00 • 2.3% • 1,148 scheduled flights • 1,148 scheduled</title></rect>
+<rect x="494" y="695" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sun 10:00 • 1.4% • 1,013 scheduled flights • 1,013 scheduled</title></rect>
+<rect x="534" y="695" width="38" height="19" rx="2" fill="#e6f2ed" stroke="none"><title>LGA Sun 11:00 • 1.4% • 1,258 scheduled flights • 1,258 scheduled</title></rect>
+<rect x="574" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 12:00 • 2.0% • 1,172 scheduled flights • 1,172 scheduled</title></rect>
+<rect x="614" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 13:00 • 2.2% • 1,198 scheduled flights • 1,198 scheduled</title></rect>
+<rect x="654" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 14:00 • 2.7% • 1,292 scheduled flights • 1,292 scheduled</title></rect>
+<rect x="694" y="695" width="38" height="19" rx="2" fill="#bedfd1" stroke="none"><title>LGA Sun 15:00 • 3.6% • 1,584 scheduled flights • 1,584 scheduled</title></rect>
+<rect x="734" y="695" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sun 16:00 • 5.8% • 1,054 scheduled flights • 1,054 scheduled</title></rect>
+<rect x="774" y="695" width="38" height="19" rx="2" fill="#8ac7b8" stroke="none"><title>LGA Sun 17:00 • 5.4% • 1,300 scheduled flights • 1,300 scheduled</title></rect>
+<rect x="814" y="695" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sun 18:00 • 7.0% • 1,434 scheduled flights • 1,434 scheduled</title></rect>
+<rect x="854" y="695" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sun 19:00 • 7.1% • 1,259 scheduled flights • 1,259 scheduled</title></rect>
+<rect x="894" y="695" width="38" height="19" rx="2" fill="#287e82" stroke="none"><title>LGA Sun 20:00 • 9.7% • 1,160 scheduled flights • 1,160 scheduled</title></rect>
+<rect x="934" y="695" width="38" height="19" rx="2" fill="#52a59e" stroke="none"><title>LGA Sun 21:00 • 7.4% • 771 scheduled flights • 771 scheduled</title></rect>
+<rect x="974" y="695" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sun 22:00 • 12.8% • 109 scheduled flights • 109 scheduled</title></rect>
+<rect x="1014" y="695" width="38" height="19" rx="2" fill="#dce5eb" stroke="none"><title>LGA Sun 23:00 • 0.0% • 1 scheduled flights • 1 scheduled</title></rect>
+<rect x="28" y="743" width="69" height="13" rx="2" fill="#e6f2ed"/>
+<text x="28" y="775" font-size="11" >0.0%</text>
+<rect x="99" y="743" width="69" height="13" rx="2" fill="#bedfd1"/>
+<text x="99" y="775" font-size="11" >2.0%</text>
+<rect x="170" y="743" width="69" height="13" rx="2" fill="#8ac7b8"/>
+<text x="170" y="775" font-size="11" >4.0%</text>
+<rect x="241" y="743" width="69" height="13" rx="2" fill="#52a59e"/>
+<text x="241" y="775" font-size="11" >6.0%</text>
+<rect x="312" y="743" width="69" height="13" rx="2" fill="#287e82"/>
+<text x="312" y="775" font-size="11" >8.0%</text>
+<rect x="383" y="743" width="69" height="13" rx="2" fill="#1a5362"/>
+<text x="383" y="775" font-size="11" >10.0%</text>
+<rect x="454" y="743" width="69" height="13" rx="2" fill="#163447"/>
+<text x="454" y="775" font-size="11" >12.0%+</text>
+<rect x="586" y="743" width="15" height="13" rx="2" fill="#dce5eb" stroke="none"/>
+<text x="608" y="754" font-size="12" >Below volume threshold</text>
+<rect x="811" y="743" width="15" height="13" rx="2" fill="#fbfcfd" stroke="#dce5eb"/>
+<text x="833" y="754" font-size="12" >No scheduled flights</text>
+<text x="28" y="804" font-size="12" >Source: U.S. Bureau of Transportation Statistics  ·  Exact counts and rates: outputs/weekday_hour.csv</text>
+</g>
+</svg>
